@@ -1,3 +1,21 @@
+# Tu-154B2 CE — community fork
+
+> **Unofficial fork.** This repository is an independent fork of
+> [Unicode4all/Tu-154B2-CE](https://github.com/Unicode4all/Tu-154B2-CE).
+> All credit for the aircraft goes to its authors (and to Masterskaya and Felis before them).
+> This fork is not affiliated with or endorsed by them; please report issues with this
+> fork here, not to the original project. Fixes made here are offered back upstream where possible.
+>
+> **Неофициальный форк** проекта [Unicode4all/Tu-154B2-CE](https://github.com/Unicode4all/Tu-154B2-CE).
+> Самолёт создан его авторами (а до них — Masterskaya и Felis). Этот форк развивается
+> независимо и не связан с ними; об ошибках форка пишите сюда, а не в оригинальный проект.
+>
+> Licensed under GPL-3.0, same as the original (see `LICENSE.md`).
+
+---
+
+*Original README follows.*
+
 # Tu-154B2 CE (Community Edition)
 
 [![Nightly Build](https://github.com/Unicode4all/Tu-154B2-CE/actions/workflows/nightly-build.yml/badge.svg)](https://github.com/Unicode4all/Tu-154B2-CE/actions/workflows/nightly-build.yml)
