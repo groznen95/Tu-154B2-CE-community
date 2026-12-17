@@ -94,7 +94,6 @@ deflection_mtr_2 = globalProperty("sim/flightmodel2/gear/tire_vertical_deflectio
 deflection_mtr_3 = globalProperty("sim/flightmodel2/gear/tire_vertical_deflection_mtr[2]") -- 
 
 
-enable_crew_vo = globalPropertyi("tu154b2/custom/sounds/enable_crew_vo") -- включены фразы екипажа
 show_fail_panel = globalPropertyi("tu154b2/custom/panels/show_fail_panel") -- показать панель отказов
 show_gns = globalPropertyi("tu154b2/custom/anim/show_gns")
 --show_RXP = globalPropertyi("tu154b2/custom/anim/RXP")
@@ -931,30 +930,6 @@ components = {
 	
 	
 	
-	-- enable crew voices
-	text_draw {
-		position = {32, 200, 55, 60},
-		text = function()
-			if get(enable_crew_vo) == 1 then return "CREW VO ENABLED"
-			else return	"CREW VO DISABLED" end
-		end,
-		-- font = text_font,
-		color = {0,0,0,1},
-		visible = true,
-	},
-
-	clickable {
-		position = {23, 190, 200, 35},
-      
-		onMouseDown = function() 
-			set(enable_crew_vo, 1 - get(enable_crew_vo))
-			--set(save_state, 1)
-			return true
-		end,
-	},
-
-
-
 	-- Enable failures
 	text_draw {
 		position = {32, 158, 55, 60},

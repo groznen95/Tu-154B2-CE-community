@@ -173,9 +173,9 @@
       "description": "Последний компонент: 2D-окна (НВУ, АБСУ, загрузка, чек-листы, наземное обслуживание, отказы), их кнопки clickable пишут те же датарефы, что и 3D-кабина. Позиции окон — panels.txt.",
       "files": ["plugins/sasl/data/modules/Custom Module/panels_2d/panels_2d.lua:97", "plugins/sasl/data/modules/Custom Module/panels_2d/load_panel.lua", "plugins/sasl/data/modules/Custom Module/panels_2d/failures_2d.lua", "panels.txt"],
       "data": ["tu154b2/custom/payload/*", "failures/*", "lang/*", "sounds_voulme"] },
-    { "id": "snd", "label": "sounds", "hint": "звук и голоса", "layer": "view", "cluster": "pres",
-      "description": "Звуки кабины, двигателей, дверей, касания и речевые чек-листы экипажа (chk_*, crew_voices). Только читает датарефы (lights, gauges, absu, alarm…).",
-      "files": ["plugins/sasl/data/modules/Custom Module/sounds/sounds.lua:5", "plugins/sasl/data/modules/Custom Module/sounds/crew_voices.lua"],
+    { "id": "snd", "label": "sounds", "hint": "звук", "layer": "view", "cluster": "pres",
+      "description": "Звуки кабины, двигателей, дверей и касания. Голоса экипажа и речевые чек-листы (crew_voices, chk_*) удалены из форка. Только читает датарефы (lights, gauges, absu, alarm…).",
+      "files": ["plugins/sasl/data/modules/Custom Module/sounds/sounds.lua:5", "plugins/sasl/data/modules/Custom Module/sounds/cockpit_sounds.lua"],
       "data": ["tu154b2/custom/alarm/*", "checklist/*"] },
 
     { "id": "xt-smooth", "label": "zsmooth_lights", "hint": "плавные лампы", "layer": "external", "cluster": "xtl",
