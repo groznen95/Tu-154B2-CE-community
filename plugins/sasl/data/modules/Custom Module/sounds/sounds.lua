@@ -7,7 +7,6 @@ components = {
 	cockpit_sounds {},
 	engines_sound {},
 	starter_cutout {},
-	crew_voices {},
 	engine_whine {},
 	touchdown {},
 	FE_top_sounds {},
