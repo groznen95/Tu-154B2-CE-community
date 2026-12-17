@@ -16,3 +16,5 @@ plugins/sasl/data/modules/configuration/configuration.ini
 black_box/
 KLNconfig.txt
 tu154_prefs.txt
+efb_os_settings.json
+efb_os_test_ofp.json
