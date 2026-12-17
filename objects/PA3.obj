@@ -9425,7 +9425,7 @@ IDX	7037
 		ANIM_begin
 		ANIM_trans	-0.03551	-1.85787	-21.639311	-0.03551	-1.85787	-21.639311
 		ANIM_rotate	1	0	0	82.381018	82.381018
-		ANIM_trans_begin	tu154b2/custom/buttons/nvu/pa3/cursor_left_btn
+		ANIM_trans_begin	tu154b2/custom/buttons/nvu/pa3/cursor_left_btn_anim
 		ANIM_trans_key	0	0.21394361	0.067088924	0.019468786
 		ANIM_trans_key	1	0.21394361	0.058268503	0.019468786
 		ANIM_trans_end
@@ -9434,7 +9434,7 @@ IDX	7037
 		ANIM_begin
 		ANIM_trans	-0.03551	-1.85787	-21.639311	-0.03551	-1.85787	-21.639311
 		ANIM_rotate	1	0	0	82.381018	82.381018
-		ANIM_trans_begin	tu154b2/custom/buttons/nvu/pa3/cursor_right_btn
+		ANIM_trans_begin	tu154b2/custom/buttons/nvu/pa3/cursor_right_btn_anim
 		ANIM_trans_key	0	0.23523318	0.067088924	0.019468786
 		ANIM_trans_key	1	0.23523318	0.058268503	0.019468786
 		ANIM_trans_end
@@ -9443,7 +9443,7 @@ IDX	7037
 		ANIM_begin
 		ANIM_trans	-0.03551	-1.85787	-21.639311	-0.03551	-1.85787	-21.639311
 		ANIM_rotate	1	0	0	82.381018	82.381018
-		ANIM_trans_begin	tu154b2/custom/buttons/nvu/pa3/scroll_up_btn
+		ANIM_trans_begin	tu154b2/custom/buttons/nvu/pa3/scroll_up_btn_anim
 		ANIM_trans_key	0	0.26363221	0.067088924	0.019468786
 		ANIM_trans_key	1	0.26363221	0.058268503	0.019468786
 		ANIM_trans_end
@@ -9452,7 +9452,7 @@ IDX	7037
 		ANIM_begin
 		ANIM_trans	-0.03551	-1.85787	-21.639311	-0.03551	-1.85787	-21.639311
 		ANIM_rotate	1	0	0	82.381018	82.381018
-		ANIM_trans_begin	tu154b2/custom/buttons/nvu/pa3/release_btn
+		ANIM_trans_begin	tu154b2/custom/buttons/nvu/pa3/release_btn_anim
 		ANIM_trans_key	0	0.28458818	0.067088924	0.019468786
 		ANIM_trans_key	1	0.28458818	0.058268503	0.019468786
 		ANIM_trans_end
@@ -9461,7 +9461,7 @@ IDX	7037
 		ANIM_begin
 		ANIM_trans	-0.03551	-1.85787	-21.639311	-0.03551	-1.85787	-21.639311
 		ANIM_rotate	1	0	0	82.381018	82.381018
-		ANIM_trans_begin	tu154b2/custom/buttons/nvu/pa3/scroll_down_btn
+		ANIM_trans_begin	tu154b2/custom/buttons/nvu/pa3/scroll_down_btn_anim
 		ANIM_trans_key	0	0.30552861	0.067088924	0.019468786
 		ANIM_trans_key	1	0.30552861	0.058268503	0.019468786
 		ANIM_trans_end
@@ -9491,11 +9491,11 @@ IDX	7037
 		ANIM_begin
 		ANIM_trans	0.14504001	-1.86861	-21.573931	0.14504001	-1.86861	-21.573931
 		ANIM_rotate	1	0	0	82.381018	82.381018
-		ANIM_rotate_begin	0	0	-1	tu154b2/custom/switchers/nvu/pa3/mode_sw
+		ANIM_rotate_begin	0	0	-1	tu154b2/custom/switchers/nvu/pa3/mode_sw_anim
 		ANIM_rotate_key	0	39.116388
 		ANIM_rotate_key	1	-38.487761
 		ANIM_rotate_end
-		ANIM_rotate_begin	1	0	-0	tu154b2/custom/switchers/nvu/pa3/mode_sw
+		ANIM_rotate_begin	1	0	-0	tu154b2/custom/switchers/nvu/pa3/mode_sw_anim
 		ANIM_rotate_key	0	-89.999989
 		ANIM_rotate_key	1	-90.000009
 		ANIM_rotate_end
@@ -9505,11 +9505,11 @@ IDX	7037
 		ANIM_begin
 		ANIM_trans	0.32302999	-1.86861	-21.573931	0.32302999	-1.86861	-21.573931
 		ANIM_rotate	1	0	0	82.381018	82.381018
-		ANIM_rotate_begin	0	0	-1	tu154b2/custom/switchers/nvu/pa3/power_sw
+		ANIM_rotate_begin	0	0	-1	tu154b2/custom/switchers/nvu/pa3/power_sw_anim
 		ANIM_rotate_key	0	39.116388
 		ANIM_rotate_key	1	-45.501108
 		ANIM_rotate_end
-		ANIM_rotate_begin	1	0	-0	tu154b2/custom/switchers/nvu/pa3/power_sw
+		ANIM_rotate_begin	1	0	-0	tu154b2/custom/switchers/nvu/pa3/power_sw_anim
 		ANIM_rotate_key	0	-89.999989
 		ANIM_rotate_key	1	-90.000003
 		ANIM_rotate_end

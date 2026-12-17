@@ -68314,7 +68314,7 @@ TRIS 94401 6
 ANIM_end
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 -0.005457 0.000000 0.000000 0.000000 1.000000 tu154b2/custom/switchers/ovhd/sp50_night_day
+ANIM_trans 0.000000 0.000000 0.000000 -0.005457 0.000000 0.000000 0.000000 1.000000 tu154b2/custom/switchers/ovhd/sp50_night_day_anim
 ANIM_begin
 ANIM_hide 8.100000 10.000000 tu154b2/custom/switchers/eng/msrp_route_hun
 ANIM_hide 0.000000 7.900000 tu154b2/custom/switchers/eng/msrp_route_hun

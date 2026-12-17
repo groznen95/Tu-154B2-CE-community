@@ -78979,28 +78979,28 @@ ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/small/throttle_1_fire 
 TRIS 59754 90
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.004600 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/cold_eng_1
+ANIM_trans 0.000000 0.000000 0.000000 0.004600 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/cold_eng_1_anim
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.004600 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/cold_eng_2
+ANIM_trans 0.000000 0.000000 0.000000 0.004600 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/cold_eng_2_anim
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.004600 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/cold_eng_3
+ANIM_trans 0.000000 0.000000 0.000000 0.004600 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/cold_eng_3_anim
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.004500 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/fire_ext_3
+ANIM_trans 0.000000 0.000000 0.000000 0.004500 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/fire_ext_3_anim
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.004600 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/fire_ext_2
+ANIM_trans 0.000000 0.000000 0.000000 0.004600 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/fire_ext_2_anim
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.004600 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/fire_ext_1
+ANIM_trans 0.000000 0.000000 0.000000 0.004600 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/fire_ext_1_anim
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.004500 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/cold_apu
+ANIM_trans 0.000000 0.000000 0.000000 0.004500 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/cold_apu_anim
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.004600 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/neutral_gas
+ANIM_trans 0.000000 0.000000 0.000000 0.004600 0.003900 0.000000 0.000000 1.000000 tu154b2/custom/buttons/eng/neutral_gas_anim
 ANIM_end
 ANIM_begin
 ANIM_trans -0.193058 -2.034560 -21.147301 -0.193058 -2.034560 -21.147301 0.000000 0.000000 none
@@ -79052,85 +79052,85 @@ ANIM_trans 0.107650 2.034560 21.147301 0.107650 2.034560 21.147301 0.000000 0.00
 TRIS 60432 84
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000752 -0.000294 0.000000 1.000000 tu154b2/custom/buttons/console/absu_zk
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000752 -0.000294 0.000000 1.000000 tu154b2/custom/buttons/console/absu_zk_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_zk  700
 TRIS 60516 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000752 -0.000294 0.000000 1.000000 tu154b2/custom/buttons/console/absu_reset
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000752 -0.000294 0.000000 1.000000 tu154b2/custom/buttons/console/absu_reset_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_reset  700
 TRIS 60750 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000761 -0.000289 0.000000 1.000000 tu154b2/custom/buttons/console/absu_az2
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000761 -0.000289 0.000000 1.000000 tu154b2/custom/buttons/console/absu_az2_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_az2  700
 TRIS 60984 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000784 -0.000291 0.000000 1.000000 tu154b2/custom/buttons/console/absu_az1
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000784 -0.000291 0.000000 1.000000 tu154b2/custom/buttons/console/absu_az1_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_az1  700
 TRIS 61218 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000761 -0.000289 0.000000 1.000000 tu154b2/custom/buttons/console/absu_nvu
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000761 -0.000289 0.000000 1.000000 tu154b2/custom/buttons/console/absu_nvu_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_nvu   700
 TRIS 61452 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000752 -0.000298 0.000000 1.000000 tu154b2/custom/buttons/console/absu_app
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000752 -0.000298 0.000000 1.000000 tu154b2/custom/buttons/console/absu_app_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_app   700
 TRIS 61686 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000752 -0.000298 0.000000 1.000000 tu154b2/custom/buttons/console/absu_gs
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000752 -0.000298 0.000000 1.000000 tu154b2/custom/buttons/console/absu_gs_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_gz  700
 TRIS 61920 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 0.003800 0.001198 0.000000 1.000000 tu154b2/custom/buttons/console/absu_throt_off_1
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 0.003800 0.001198 0.000000 1.000000 tu154b2/custom/buttons/console/absu_throt_off_1_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_thro1  700
 TRIS 62154 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 0.003800 0.001198 0.000000 1.000000 tu154b2/custom/buttons/console/absu_throt_off_2
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 0.003800 0.001198 0.000000 1.000000 tu154b2/custom/buttons/console/absu_throt_off_2_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_thro2  700
 TRIS 62388 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 0.003800 0.001198 0.000000 1.000000 tu154b2/custom/buttons/console/absu_throt_off_3
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 0.003800 0.001198 0.000000 1.000000 tu154b2/custom/buttons/console/absu_throt_off_3_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_thro3  700
 TRIS 62622 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000781 -0.000294 0.000000 1.000000 tu154b2/custom/buttons/console/absu_stab_speed
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000781 -0.000294 0.000000 1.000000 tu154b2/custom/buttons/console/absu_stab_speed_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_stab_spd  700
 TRIS 62856 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000807 0.000000 0.000000 1.000000 tu154b2/custom/buttons/console/absu_stab_m
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000807 0.000000 0.000000 1.000000 tu154b2/custom/buttons/console/absu_stab_m_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_stab_m  700
 TRIS 63090 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000807 0.000000 0.000000 1.000000 tu154b2/custom/buttons/console/absu_stab_v
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000807 0.000000 0.000000 1.000000 tu154b2/custom/buttons/console/absu_stab_v_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_stab_v  700
 TRIS 63324 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000807 0.000000 0.000000 1.000000 tu154b2/custom/buttons/console/absu_stab_h
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000807 0.000000 0.000000 1.000000 tu154b2/custom/buttons/console/absu_stab_h_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_stab_h  700
 TRIS 63558 234
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.001417 0.000000 0.000000 1.000000 tu154b2/custom/buttons/console/absu_stab
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.001417 0.000000 0.000000 1.000000 tu154b2/custom/buttons/console/absu_stab_anim
 ATTR_light_level 0.000000 1.000000  tu154b2/custom/lights/button/absu_stab  700
 TRIS 63792 78
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.004000 0.000000 0.000000 1.000000 tu154b2/custom/buttons/console/pdu406_control
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.004000 0.000000 0.000000 1.000000 tu154b2/custom/buttons/console/pdu406_control_anim
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.004000 0.000000 0.000000 1.000000 tu154b2/custom/buttons/console/pdu406_sound_off
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.004000 0.000000 0.000000 1.000000 tu154b2/custom/buttons/console/pdu406_sound_off_anim
 ANIM_end
 ATTR_light_level 0.000000 1.000000  sim/custom/lights/small/turn_on_aux_new  700
 TRIS 63870 96

@@ -476666,7 +476666,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86619997	-1.2869999	-19.649	0.86619997	-1.2869999	-19.649
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank2_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank2_left_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -476676,7 +476676,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86619997	-1.2869999	-19.6066	0.86619997	-1.2869999	-19.6066
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank2_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank2_right_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -476685,7 +476685,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86606002	-1.39518	-19.649	0.86606002	-1.39518	-19.649
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank3_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank3_left_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -476694,7 +476694,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86606002	-1.39518	-19.606701	0.86606002	-1.39518	-19.606701
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank3_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank3_right_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -476718,7 +476718,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86615998	-1.43656	-19.649	0.86615998	-1.43656	-19.649
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank4
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank4_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -476727,7 +476727,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86611003	-1.48736	-19.655899	0.86611003	-1.48736	-19.655899
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank1_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank1_1_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -476736,7 +476736,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86611003	-1.48736	-19.634501	0.86611003	-1.48736	-19.634501
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank1_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank1_2_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -476745,7 +476745,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86611003	-1.48736	-19.613199	0.86611003	-1.48736	-19.613199
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank1_3
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank1_3_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -476754,7 +476754,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86611003	-1.48736	-19.591801	0.86611003	-1.48736	-19.591801
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank1_4
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/pump_tank1_4_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -476763,7 +476763,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86647999	-1.4105099	-19.562901	0.86647999	-1.4105099	-19.562901
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_trans
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_trans_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -476772,7 +476772,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86475998	-1.413	-19.515699	0.86475998	-1.413	-19.515699
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_porc
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_porc_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -476841,7 +476841,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86214	-1.55335	-19.572201	0.86214	-1.55335	-19.572201
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_level
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_level_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -476850,7 +476850,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86214	-1.55335	-19.572201	0.86214	-1.55335	-19.572201
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_flow_mode
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_flow_mode_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -476859,7 +476859,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.8624	-1.55555	-19.476299	0.8624	-1.55555	-19.476299
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_flow_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_flow_on_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -476877,7 +476877,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86183	-1.55352	-19.572201	0.86183	-1.55352	-19.572201
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_meter_mech_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_meter_mech_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -476886,7 +476886,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86214	-1.55335	-19.572201	0.86214	-1.55335	-19.572201
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_meter_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fuel_meter_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -476895,7 +476895,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86168998	-1.5547301	-19.4694	0.86168998	-1.5547301	-19.4694
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fire_valve_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fire_valve_1_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -476904,7 +476904,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86168998	-1.5547301	-19.447599	0.86168998	-1.5547301	-19.447599
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fire_valve_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fire_valve_2_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -476922,7 +476922,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86168998	-1.5547301	-19.425301	0.86168998	-1.5547301	-19.425301
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fire_valve_3
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/fuel/fire_valve_3_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -476986,7 +476986,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.84028	-1.6741199	-19.5695	0.84028	-1.6741199	-19.5695
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/hydro/connect2to1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/hydro/connect2to1_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -477005,7 +477005,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.84028	-1.6741199	-19.5695	0.84028	-1.6741199	-19.5695
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/hydro/pump_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/hydro/pump_2_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477023,7 +477023,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.84028	-1.6741199	-19.5695	0.84028	-1.6741199	-19.5695
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/hydro/pump_3
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/hydro/pump_3_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477105,7 +477105,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86636001	-1.2967401	-19.295401	0.86636001	-1.2967401	-19.295401
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin_sel_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477124,7 +477124,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86501002	-1.3505501	-19.341499	0.86501002	-1.3505501	-19.341499
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cockpit_temp_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cockpit_temp_set_anim
 			ANIM_rotate_key	20	0
 			ANIM_rotate_key	30	54.999938
 			ANIM_rotate_end
@@ -477133,7 +477133,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86589998	-1.3858401	-19.3431	0.86589998	-1.3858401	-19.3431
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cockpit_mode_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cockpit_mode_set_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_key	2	17.099925
@@ -477142,7 +477142,7 @@ ATTR_light_level	0	1		1000 3000
 							ANIM_begin
 							ANIM_trans	-0	0	-0.00001	-0	0	-0.00001
 							ANIM_rotate	1	0	0	-90.00021	-90.00021
-							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cockpit_mode_set
+							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cockpit_mode_set_anim
 							ANIM_rotate_key	0	0
 							ANIM_rotate_key	1	0
 							ANIM_rotate_key	2	-21.049897
@@ -477151,7 +477151,7 @@ ATTR_light_level	0	1		1000 3000
 											ANIM_begin
 											ANIM_trans	-0	-0.00001	0	-0	-0.00001	0
 											ANIM_rotate	0	0	-1	90.00021	90.00021
-											ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cockpit_mode_set
+											ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cockpit_mode_set_anim
 											ANIM_rotate_key	0	0
 											ANIM_rotate_key	1	0
 											ANIM_rotate_key	2	-8.3697676
@@ -477164,7 +477164,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86690003	-1.38634	-19.274	0.86690003	-1.38634	-19.274
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin1_mode_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin1_mode_set_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_key	2	17.099925
@@ -477173,7 +477173,7 @@ ATTR_light_level	0	1		1000 3000
 							ANIM_begin
 							ANIM_trans	-0	0	-0.00001	-0	0	-0.00001
 							ANIM_rotate	1	0	0	-90.00021	-90.00021
-							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin1_mode_set
+							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin1_mode_set_anim
 							ANIM_rotate_key	0	0
 							ANIM_rotate_key	1	0
 							ANIM_rotate_key	2	-21.049897
@@ -477182,7 +477182,7 @@ ATTR_light_level	0	1		1000 3000
 											ANIM_begin
 											ANIM_trans	-0	-0.00001	0	-0	-0.00001	0
 											ANIM_rotate	0	0	-1	90.00021	90.00021
-											ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin1_mode_set
+											ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin1_mode_set_anim
 											ANIM_rotate_key	0	0
 											ANIM_rotate_key	1	0
 											ANIM_rotate_key	2	-8.3697676
@@ -477195,7 +477195,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86489999	-1.38634	-19.237	0.86489999	-1.38634	-19.237
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin2_mode_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin2_mode_set_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_key	2	17.099925
@@ -477204,7 +477204,7 @@ ATTR_light_level	0	1		1000 3000
 							ANIM_begin
 							ANIM_trans	-0	0	-0.00001	-0	0	-0.00001
 							ANIM_rotate	1	0	0	-90.00021	-90.00021
-							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin2_mode_set
+							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin2_mode_set_anim
 							ANIM_rotate_key	0	0
 							ANIM_rotate_key	1	0
 							ANIM_rotate_key	2	-21.049897
@@ -477213,7 +477213,7 @@ ATTR_light_level	0	1		1000 3000
 											ANIM_begin
 											ANIM_trans	-0	-0.00001	0.00039999999	-0	-0.00001	0.00039999999
 											ANIM_rotate	0	0	-1	90.00021	90.00021
-											ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin2_mode_set
+											ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin2_mode_set_anim
 											ANIM_rotate_key	0	0
 											ANIM_rotate_key	1	0
 											ANIM_rotate_key	2	-8.3697676
@@ -477288,7 +477288,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.8664	-1.49404	-19.378	0.8664	-1.49404	-19.378
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/left_sys_mode_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/left_sys_mode_set_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_key	2	17.099925
@@ -477297,7 +477297,7 @@ ATTR_light_level	0	1		1000 3000
 							ANIM_begin
 							ANIM_trans	0	0	-0.00001	0	0	-0.00001
 							ANIM_rotate	1	0	0	-90.00021	-90.00021
-							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/left_sys_mode_set
+							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/left_sys_mode_set_anim
 							ANIM_rotate_key	0	0
 							ANIM_rotate_key	1	0
 							ANIM_rotate_key	2	-21.049897
@@ -477306,7 +477306,7 @@ ATTR_light_level	0	1		1000 3000
 											ANIM_begin
 											ANIM_trans	0	-0.00001	0	0	-0.00001	0
 											ANIM_rotate	0	0	-1	90.00021	90.00021
-											ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/left_sys_mode_set
+											ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/left_sys_mode_set_anim
 											ANIM_rotate_key	0	0
 											ANIM_rotate_key	1	0
 											ANIM_rotate_key	2	-8.3697676
@@ -477319,7 +477319,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.8664	-1.49404	-19.2442	0.8664	-1.49404	-19.2442
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/right_sys_mode_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/right_sys_mode_set_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_key	2	17.099925
@@ -477328,7 +477328,7 @@ ATTR_light_level	0	1		1000 3000
 							ANIM_begin
 							ANIM_trans	0	0	-0.00001	0	0	-0.00001
 							ANIM_rotate	1	0	0	-90.00021	-90.00021
-							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/right_sys_mode_set
+							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/right_sys_mode_set_anim
 							ANIM_rotate_key	0	0
 							ANIM_rotate_key	1	0
 							ANIM_rotate_key	2	-21.049897
@@ -477337,7 +477337,7 @@ ATTR_light_level	0	1		1000 3000
 											ANIM_begin
 											ANIM_trans	0	-0.00001	0	0	-0.00001	0
 											ANIM_rotate	0	0	-1	90.00021	90.00021
-											ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/right_sys_mode_set
+											ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/right_sys_mode_set_anim
 											ANIM_rotate_key	0	0
 											ANIM_rotate_key	1	0
 											ANIM_rotate_key	2	-8.3697676
@@ -477381,7 +477381,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86330003	-1.50753	-19.2962	0.86330003	-1.50753	-19.2962
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/sys_temp_select
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/sys_temp_select_anim
 			ANIM_rotate_key	0	90.000207
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -477405,7 +477405,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.84535003	-1.64606	-19.330601	0.84535003	-1.64606	-19.330601
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/psvp_left_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/psvp_left_on_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -477414,7 +477414,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.84535003	-1.64606	-19.259899	0.84535003	-1.64606	-19.259899
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/psvp_right_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/psvp_right_on_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -477450,7 +477450,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.84522003	-1.64621	-19.308201	0.84522003	-1.64621	-19.308201
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/air_valve_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/air_valve_left_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -477459,7 +477459,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.84522003	-1.64621	-19.2827	0.84522003	-1.64621	-19.2827
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/air_valve_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/air_valve_right_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -477468,7 +477468,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.83802003	-1.6831501	-19.356701	0.83802003	-1.6831501	-19.356701
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/eng_valve_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/eng_valve_1_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477477,7 +477477,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.83792001	-1.68304	-19.336	0.83792001	-1.68304	-19.336
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/eng_valve_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/eng_valve_2_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477486,7 +477486,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.83792001	-1.68304	-19.315001	0.83792001	-1.68304	-19.315001
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/eng_valve_3
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/eng_valve_3_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477510,7 +477510,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.83780998	-1.6829	-19.294901	0.83780998	-1.6829	-19.294901
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/dubler_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/dubler_on_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -477519,7 +477519,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.83503997	-1.6691	-19.282301	0.83503997	-1.6691	-19.282301
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/dubler_on_cap
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/dubler_on_cap_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	109.99988
 			ANIM_rotate_end
@@ -477542,7 +477542,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_rotate	0	1	0	-0.049847328	-0.049847328
 			ANIM_rotate	0	0	-1	-0.049847328	-0.049847328
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/starter_switch
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/starter_switch_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477554,7 +477554,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_rotate	0	1	0	39.659566	39.659566
 			ANIM_rotate	0	0	-1	39.659566	39.659566
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/starter_eng_select
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/starter_eng_select_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	20.340001
 			ANIM_rotate_key	2	-32.609891
@@ -477565,7 +477565,7 @@ ATTR_light_level	0	1		1000 3000
 							ANIM_rotate	0	1	0	39.659566	39.659566
 							ANIM_rotate	0	0	-1	-39.659566	-39.659566
 							ANIM_rotate	1	0	0	-90.00021	-90.00021
-							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/starter_eng_select
+							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/starter_eng_select_anim
 							ANIM_rotate_key	0	0
 							ANIM_rotate_key	1	-23.119992
 							ANIM_rotate_key	2	4.3802622
@@ -477575,7 +477575,7 @@ ATTR_light_level	0	1		1000 3000
 											ANIM_rotate	0	1	0	-50.339499	-50.339499
 											ANIM_rotate	0	0	-1	50.339499	50.339499
 											ANIM_rotate	1	0	0	-90.00021	-90.00021
-											ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/starter_eng_select
+											ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/starter_eng_select_anim
 											ANIM_rotate_key	0	0
 											ANIM_rotate_key	1	-17.380101
 											ANIM_rotate_key	2	17.429949
@@ -477601,7 +477601,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_rotate	0	1	0	-0.049847328	-0.049847328
 			ANIM_rotate	0	0	-1	-0.049847328	-0.049847328
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/starter_mode
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/starter_mode_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477619,7 +477619,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.83977002	-1.1219	-19.1661	0.83977002	-1.1219	-19.1661
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/sard_disable
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/sard_disable_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -477690,7 +477690,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.81231999	-1.09026	-20.1621	0.81231999	-1.09026	-20.1621
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vent_3
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vent_3_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477700,7 +477700,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.75313997	-1.02042	-20.0938	0.75313997	-1.02042	-20.0938
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_rud_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_rud_1_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477709,7 +477709,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.79365999	-1.0684299	-20.0973	0.79365999	-1.0684299	-20.0973
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_ail_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_ail_1_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477718,7 +477718,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.83516997	-1.11709	-20.095501	0.83516997	-1.11709	-20.095501
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_elev_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_elev_1_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477727,7 +477727,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.83516997	-1.11709	-20.064699	0.83516997	-1.11709	-20.064699
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_elev_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_elev_2_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477736,7 +477736,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.79365999	-1.0684299	-20.0665	0.79365999	-1.0684299	-20.0665
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_ail_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_ail_2_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477759,7 +477759,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.75313997	-1.02042	-20.063	0.75313997	-1.02042	-20.063
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_rud_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_rud_2_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477769,7 +477769,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.75313997	-1.02042	-20.0348	0.75313997	-1.02042	-20.0348
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_rud_3
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_rud_3_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477778,7 +477778,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.76305002	-1.03212	-19.997499	0.76305002	-1.03212	-19.997499
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_circuit_auto_man
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_circuit_auto_man_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	-60.000138
 			ANIM_rotate_end
@@ -477787,7 +477787,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.79365999	-1.0684299	-20.0383	0.79365999	-1.0684299	-20.0383
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_ail_3
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_ail_3_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477796,7 +477796,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.83516997	-1.11709	-20.036501	0.83516997	-1.11709	-20.036501
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_elev_3
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_ra56_elev_3_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477805,7 +477805,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.80434	-1.08076	-19.996901	0.80434	-1.08076	-19.996901
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_long_control
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/hydro_long_control_anim
 			ANIM_rotate_key	0	60.000138
 			ANIM_rotate_key	1	0
 			ANIM_rotate_end
@@ -477832,7 +477832,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.81573999	-1.0774601	-19.455299	0.81573999	-1.0774601	-19.455299
 			ANIM_rotate	0	0	-1	49.465165	49.465165
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/fire_sensor_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/fire_sensor_sel_anim
 			ANIM_rotate_key	0	90.000207
 			ANIM_rotate_key	1	120.00028
 			ANIM_rotate_end
@@ -477841,7 +477841,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.76010001	-1.02904	-19.454901	0.76010001	-1.02904	-19.454901
 			ANIM_rotate	0	0	-1	49.465165	49.465165
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/fire_place_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/fire_place_sel_anim
 			ANIM_rotate_key	0	90.000207
 			ANIM_rotate_key	1	120.00028
 			ANIM_rotate_end
@@ -477864,7 +477864,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.81849003	-1.0974801	-19.665899	0.81849003	-1.0974801	-19.665899
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/fire_main_switch
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/fire_main_switch_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -477874,7 +477874,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.73790997	-1.00177	-19.591801	0.73790997	-1.00177	-19.591801
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/buttons/eng/neutral_gas
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/buttons/eng/neutral_gas_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -477883,28 +477883,28 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.72469997	-0.99649	-19.641399	0.72469997	-0.99649	-19.641399
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/heat_close_cap
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/heat_close_cap_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	69.999972
 			ANIM_rotate_end
 					TRIS	258189 324
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_apu
+	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_apu_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	-0.00079999998	-0
 	ANIM_trans_end
 		TRIS	258513 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/apu_start
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/apu_start_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0038999999	-0.00069999998	-0
 	ANIM_trans_end
 		TRIS	258717 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/apu_stop
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/apu_stop_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0038999999	-0.00069999998	-0
 	ANIM_trans_end
@@ -477915,7 +477915,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_rotate	0	1	0	18.347827	18.347827
 			ANIM_rotate	0	0	-1	-18.347827	-18.347827
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/wiper_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/wiper_right_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -478017,7 +478017,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.86496001	-1.4427299	-19.3582	0.86496001	-1.4427299	-19.3582
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/left_sys_temp_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/left_sys_temp_set_anim
 			ANIM_rotate_key	20	0
 			ANIM_rotate_key	30	54.999938
 			ANIM_rotate_end
@@ -478026,7 +478026,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.86135	-1.4427201	-19.236401	0.86135	-1.4427201	-19.236401
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/right_sys_temp_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/right_sys_temp_set_anim
 			ANIM_rotate_key	20	0
 			ANIM_rotate_key	30	54.999938
 			ANIM_rotate_end
@@ -478035,7 +478035,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.86496001	-1.3505501	-19.2365	0.86496001	-1.3505501	-19.2365
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin2_temp_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin2_temp_set_anim
 			ANIM_rotate_key	20	0
 			ANIM_rotate_key	30	54.999938
 			ANIM_rotate_end
@@ -478044,7 +478044,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.86496001	-1.3505501	-19.281	0.86496001	-1.3505501	-19.281
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin1_temp_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/cabin1_temp_set_anim
 			ANIM_rotate_key	20	0
 			ANIM_rotate_key	30	54.999938
 			ANIM_rotate_end
@@ -478116,7 +478116,7 @@ ATTR_light_level	0	1		1000 3000
 					TRIS	261222 78
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/console/radio
+	ANIM_trans_begin	tu154b2/custom/buttons/console/radio_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0040000002	-0
 	ANIM_trans_end
@@ -478619,7 +478619,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.31277999	-1.8646801	-21.5776	0.31277999	-1.8646801	-21.5776
 			ANIM_rotate	1	0	0	172.00021	172.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/vbe_select
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/vbe_select_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -478645,7 +478645,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.35429999	-0.91347998	-20.882999	0.35429999	-0.91347998	-20.882999
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vbe_2_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vbe_2_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -478653,7 +478653,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_end
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/tail_temp_signal_control_2
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/tail_temp_signal_control_2_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	0	-0
 	ANIM_trans_end
@@ -478686,7 +478686,7 @@ ATTR_light_level	0	1		1000 3000
 		TRIS	39840 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/tail_temp_signal_control_1
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/tail_temp_signal_control_1_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	0	-0
 	ANIM_trans_end
@@ -478704,7 +478704,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.66343999	-0.82028002	-19.415899	0.66343999	-0.82028002	-19.415899
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/gear_fan
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/gear_fan_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -478719,7 +478719,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.66343999	-0.82028002	-19.478701	0.66343999	-0.82028002	-19.478701
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/tail_temp_heat
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/tail_temp_heat_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -478734,7 +478734,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.66343999	-0.82028002	-19.450199	0.66343999	-0.82028002	-19.450199
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/door_heat
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/door_heat_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -478749,7 +478749,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/var_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/var_right_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -478764,7 +478764,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	-0.3515	-0.91346002	-20.8829	-0.3515	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tcas_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tcas_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -478779,7 +478779,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	-0.16	-0.91346002	-20.8829	-0.16	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tra_67_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tra_67_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -478794,7 +478794,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/var_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/var_left_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -478960,7 +478960,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 				ANIM_end
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_control
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_control_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	-0.00065	-0.0022499999	-0.00003
 	ANIM_trans_end
@@ -478970,7 +478970,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	26349 72
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_emerg
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_emerg_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	-0.00065	-0.0022499999	0.00003
 	ANIM_trans_end
@@ -478979,7 +478979,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	26421 72
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_but_1
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_but_1_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	-0.00135	-0.00177	-0.00075000001
 	ANIM_trans_end
@@ -478988,7 +478988,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	26493 72
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_but_2
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_but_2_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	-0.00135	-0.00177	-0.00075000001
 	ANIM_trans_end
@@ -478997,7 +478997,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	26565 72
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_but_3
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_but_3_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	-0.00135	-0.00177	-0.00075000001
 	ANIM_trans_end
@@ -479006,7 +479006,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	26637 72
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_but_4
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_but_4_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	-0.00135	-0.00177	-0.00075000001
 	ANIM_trans_end
@@ -479015,7 +479015,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	26709 72
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_sign
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/transponder_sign_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	-0.00065	-0.0022499999	-0.00003
 	ANIM_trans_end
@@ -479046,7 +479046,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_rotate	0	1	0	-26.653997	-26.653997
 			ANIM_rotate	0	0	-1	-149.35807	-149.35807
 			ANIM_rotate	1	0	0	7.4266789	7.4266789
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/transponder_mode
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/transponder_mode_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -479056,7 +479056,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.26980001	-0.91346002	-20.8829	-0.26980001	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vbe_1_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vbe_1_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -479995,7 +479995,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.15599	-1.07622	-21.253901	0.15599	-1.07622	-21.253901
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tra_67_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tra_67_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -480009,7 +480009,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.034309998	-1.0762399	-21.254	-0.034309998	-1.0762399	-21.254
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/var_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/var_left_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -480022,7 +480022,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.063919999	-1.07622	-21.253901	0.063919999	-1.07622	-21.253901
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/var_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/var_right_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -480035,7 +480035,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.030449999	-1.0762399	-21.254	0.030449999	-1.0762399	-21.254
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tcas_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tcas_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -480048,7 +480048,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.067709997	-1.0762399	-21.254	-0.067709997	-1.0762399	-21.254
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/mars_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/mars_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -480091,7 +480091,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 						ANIM_begin
 						ANIM_trans	0.023150001	-2.34725	-21.711781	0.023150001	-2.34725	-21.711781
 						ANIM_rotate	1	0	0	178.39843	178.39843
-						ANIM_trans_begin	tu154b2/custom/switchers/console/rls_on
+						ANIM_trans_begin	tu154b2/custom/switchers/console/rls_on_anim
 						ANIM_trans_key	0	0	0	-0
 						ANIM_trans_key	1	0	-0.00047999999	-0.00599
 						ANIM_trans_end
@@ -480100,7 +480100,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 						ANIM_begin
 						ANIM_trans	0.023150001	-2.34725	-21.711781	0.023150001	-2.34725	-21.711781
 						ANIM_rotate	1	0	0	178.39843	178.39843
-						ANIM_trans_begin	tu154b2/custom/switchers/console/rls_left
+						ANIM_trans_begin	tu154b2/custom/switchers/console/rls_left_anim
 						ANIM_trans_key	0	0	0	-0
 						ANIM_trans_key	1	0	-0.00023999999	-0.003
 						ANIM_trans_end
@@ -480109,7 +480109,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 						ANIM_begin
 						ANIM_trans	0.023150001	-2.34725	-21.711781	0.023150001	-2.34725	-21.711781
 						ANIM_rotate	1	0	0	178.39843	178.39843
-						ANIM_trans_begin	tu154b2/custom/switchers/console/rls_right
+						ANIM_trans_begin	tu154b2/custom/switchers/console/rls_right_anim
 						ANIM_trans_key	0	0	0	-0
 						ANIM_trans_key	1	0	-0.00023999999	-0.003
 						ANIM_trans_end
@@ -480127,7 +480127,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 								ANIM_begin
 								ANIM_trans	-0.055810001	-0.080140002	-0.18333	-0.055810001	-0.080140002	-0.18333
 								ANIM_rotate	1	0	0	76.397046	76.397046
-								ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/rls_mode
+								ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/rls_mode_anim
 								ANIM_rotate_key	0	0
 								ANIM_rotate_key	2	35.000273
 								ANIM_rotate_key	3	58.999755
@@ -480140,7 +480140,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 								ANIM_rotate	0	1	0	0.0022918312	0.0022918312
 								ANIM_rotate	0	0	-1	-0.0017188734	-0.0017188734
 								ANIM_rotate	1	0	0	75.398381	75.398381
-								ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/rls_distance
+								ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/rls_distance_anim
 								ANIM_rotate_key	2	0
 								ANIM_rotate_key	6	90.000207
 								ANIM_rotate_end
@@ -480149,7 +480149,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 						ANIM_begin
 						ANIM_trans	0.023150001	-2.34725	-21.711781	0.023150001	-2.34725	-21.711781
 						ANIM_rotate	1	0	0	178.39843	178.39843
-						ANIM_trans_begin	tu154b2/custom/switchers/console/rls_on
+						ANIM_trans_begin	tu154b2/custom/switchers/console/rls_on_anim
 						ANIM_trans_key	0	0	0	-0
 						ANIM_trans_key	1	0	0.00056999997	0.0059500001
 						ANIM_trans_end
@@ -480214,7 +480214,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 	ANIM_hide	1	1	tu154b2/custom/anim/show_taws
 		ANIM_begin
 		ANIM_trans	0	0.0014	-0.0231	0	0.0014	-0.0231
-		ANIM_trans_begin	tu154b2/custom/buttons/eng/tail_temp_signal_control_2
+		ANIM_trans_begin	tu154b2/custom/buttons/eng/tail_temp_signal_control_2_anim
 		ANIM_trans_key	0	0	0	-0
 		ANIM_trans_key	1	0.0040000002	0	-0
 		ANIM_trans_end
@@ -480228,7 +480228,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 	ANIM_hide	1	1	tu154b2/custom/anim/show_taws
 		ANIM_begin
 		ANIM_trans	0	0.0014	-0.0425	0	0.0014	-0.0425
-		ANIM_trans_begin	tu154b2/custom/buttons/eng/tail_temp_signal_control_1
+		ANIM_trans_begin	tu154b2/custom/buttons/eng/tail_temp_signal_control_1_anim
 		ANIM_trans_key	0	0	0	-0
 		ANIM_trans_key	1	0.0040000002	0	-0
 		ANIM_trans_end
@@ -480276,7 +480276,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.66343999	-0.82028002	-19.415899	0.66343999	-0.82028002	-19.415899
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/gear_fan
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/gear_fan_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -480291,7 +480291,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.66343999	-0.82028002	-19.478701	0.66343999	-0.82028002	-19.478701
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/tail_temp_heat
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/tail_temp_heat_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -480306,7 +480306,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.66343999	-0.82028002	-19.450199	0.66343999	-0.82028002	-19.450199
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/door_heat
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/door_heat_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -480613,7 +480613,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.32980001	-0.91346002	-20.8829	0.32980001	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/mars_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/mars_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -480698,7 +480698,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 						ANIM_begin
 						ANIM_trans	0.023150001	-2.34725	-21.711781	0.023150001	-2.34725	-21.711781
 						ANIM_rotate	1	0	0	178.39843	178.39843
-						ANIM_trans_begin	tu154b2/custom/switchers/console/rls_on
+						ANIM_trans_begin	tu154b2/custom/switchers/console/rls_on_anim
 						ANIM_trans_key	0	0	0	-0
 						ANIM_trans_key	1	0	-0.00047999999	-0.00599
 						ANIM_trans_end
@@ -480706,7 +480706,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 						ANIM_begin
 						ANIM_trans	0.023150001	-2.34725	-21.711781	0.023150001	-2.34725	-21.711781
 						ANIM_rotate	1	0	0	178.39843	178.39843
-						ANIM_trans_begin	tu154b2/custom/switchers/console/rls_on
+						ANIM_trans_begin	tu154b2/custom/switchers/console/rls_on_anim
 						ANIM_trans_key	0	0	0	-0
 						ANIM_trans_key	1	0	0.00056999997	0.0059500001
 						ANIM_trans_end
@@ -480802,7 +480802,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.84587997	-1.64349	-19.209299	0.84587997	-1.64349	-19.209299
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/emerg_decompress
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/airbleed/emerg_decompress_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -480812,7 +480812,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.2059	-1.0425	-21.146299	-0.2059	-1.0425	-21.146299
 			ANIM_rotate	1	0	0	-23.999483	-23.999483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_ones_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_ones_left_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	36.000083
 			ANIM_rotate_end
@@ -480822,7 +480822,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.2059	-1.0425	-21.146299	-0.2059	-1.0425	-21.146299
 			ANIM_rotate	1	0	0	-23.999483	-23.999483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_ones_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_ones_left_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	36.000083
 			ANIM_rotate_end
@@ -480830,7 +480830,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.1311	-1.0425	-21.146299	-0.1311	-1.0425	-21.146299
 			ANIM_rotate	1	0	0	-23.999483	-23.999483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_ones_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_ones_right_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	36.000083
 			ANIM_rotate_end
@@ -480840,7 +480840,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.13090999	-1.04321	-21.146299	0.13090999	-1.04321	-21.146299
 			ANIM_rotate	1	0	0	-23.999483	-23.999483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_ones_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_ones_left_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	36.000083
 			ANIM_rotate_end
@@ -480850,7 +480850,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.20607001	-1.03253	-21.151199	0.20607001	-1.03253	-21.151199
 			ANIM_rotate	1	0	0	-23.999483	-23.999483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_ones_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_ones_right_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	36.000083
 			ANIM_rotate_end
@@ -480860,7 +480860,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.20607001	-1.05919	-21.1394	0.20607001	-1.05919	-21.1394
 			ANIM_rotate	1	0	0	-23.999483	-23.999483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_tens_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_tens_right_anim
 			ANIM_rotate_key	1	0
 			ANIM_rotate_key	2	20.000238
 			ANIM_rotate_end
@@ -480870,7 +480870,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.13090999	-1.06987	-21.134501	0.13090999	-1.06987	-21.134501
 			ANIM_rotate	1	0	0	-23.999483	-23.999483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_tens_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_tens_left_anim
 			ANIM_rotate_key	1	0
 			ANIM_rotate_key	2	20.000238
 			ANIM_rotate_end
@@ -480880,7 +480880,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.1311	-1.06916	-21.134501	-0.1311	-1.06916	-21.134501
 			ANIM_rotate	1	0	0	-23.999483	-23.999483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_tens_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_tens_right_anim
 			ANIM_rotate_key	1	0
 			ANIM_rotate_key	2	20.000238
 			ANIM_rotate_end
@@ -480890,7 +480890,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.2059	-1.06916	-21.134501	-0.2059	-1.06916	-21.134501
 			ANIM_rotate	1	0	0	-23.999483	-23.999483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_tens_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_tens_left_anim
 			ANIM_rotate_key	1	0
 			ANIM_rotate_key	2	20.000238
 			ANIM_rotate_end
@@ -480900,7 +480900,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.2059	-1.0943	-21.123199	-0.2059	-1.0943	-21.123199
 			ANIM_rotate	1	0	0	156.00036	156.00036
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_hundr_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_hundr_left_anim
 			ANIM_rotate_key	1	0
 			ANIM_rotate_key	2	21.179957
 			ANIM_rotate_end
@@ -480909,7 +480909,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.1311	-1.0943	-21.123199	-0.1311	-1.0943	-21.123199
 			ANIM_rotate	1	0	0	156.00036	156.00036
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_hundr_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_hundr_right_anim
 			ANIM_rotate_key	1	0
 			ANIM_rotate_key	2	21.179957
 			ANIM_rotate_end
@@ -480918,7 +480918,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.13090999	-1.09501	-21.123199	0.13090999	-1.09501	-21.123199
 			ANIM_rotate	1	0	0	156.00036	156.00036
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_hundr_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_hundr_left_anim
 			ANIM_rotate_key	1	0
 			ANIM_rotate_key	2	21.179957
 			ANIM_rotate_end
@@ -480927,7 +480927,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.20607001	-1.08433	-21.128099	0.20607001	-1.08433	-21.128099
 			ANIM_rotate	1	0	0	156.00036	156.00036
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_hundr_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_hundr_right_anim
 			ANIM_rotate_key	1	0
 			ANIM_rotate_key	2	21.179957
 			ANIM_rotate_end
@@ -480936,7 +480936,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.10248	-0.99531001	-20.971399	0.10248	-0.99531001	-20.971399
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_mode_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_mode_right_anim
 			ANIM_rotate_key	0	9.9998324
 			ANIM_rotate_key	1	-9.9998324
 			ANIM_rotate_end
@@ -480945,7 +480945,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.10248	-0.99531001	-20.971399	0.10248	-0.99531001	-20.971399
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_mode_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_mode_left_anim
 			ANIM_rotate_key	0	9.9998324
 			ANIM_rotate_key	1	-9.9998324
 			ANIM_rotate_end
@@ -480954,7 +480954,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.16553999	-0.94861001	-20.8661	0.16553999	-0.94861001	-20.8661
 			ANIM_rotate	1	0	0	-113.99969	-113.99969
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_mode
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_mode_anim
 			ANIM_rotate_key	0	9.9998324
 			ANIM_rotate_key	2	-9.9998324
 			ANIM_rotate_end
@@ -480963,7 +480963,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.16553999	-0.95657003	-20.8925	0.16553999	-0.95657003	-20.8925
 			ANIM_rotate	1	0	0	-113.99969	-113.99969
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_course_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_course_set_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	-9.9998324
 			ANIM_rotate_end
@@ -480972,14 +480972,14 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.12271	-0.94861001	-20.8661	0.12271	-0.94861001	-20.8661
 			ANIM_rotate	1	0	0	-113.99969	-113.99969
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_lat_mode
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_lat_mode_anim
 			ANIM_rotate_key	-1	9.9998324
 			ANIM_rotate_key	1	-9.9998324
 			ANIM_rotate_end
 					TRIS	79128 360
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/tks_corrr_button
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/tks_corrr_button_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	0.00257	-0.00083999999
 	ANIM_trans_end
@@ -481051,7 +481051,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_trans	0.1076	-2.0325999	-21.028299	0.1076	-2.0325999	-21.028299
 			ANIM_rotate	0	1	0	90.00021	90.00021
 			ANIM_rotate	1	0	0	-179.99985	-179.99985
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/nvu_param_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/nvu_param_sel_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -481059,7 +481059,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_end
 			ANIM_begin
 			ANIM_trans	0.17039999	-2.0325999	-21.0348	0.17039999	-2.0325999	-21.0348
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/nvu_turn_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/nvu_turn_sel_anim
 			ANIM_rotate_key	0	60.000138
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -481859,105 +481859,105 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 					TRIS	89670 60
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/nvu/zpu_1_left_btn
+	ANIM_trans_begin	tu154b2/custom/buttons/nvu/zpu_1_left_btn_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0015	-0
 	ANIM_trans_end
 		TRIS	89730 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/nvu/zpu_1_ctr_btn
+	ANIM_trans_begin	tu154b2/custom/buttons/nvu/zpu_1_ctr_btn_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0015	-0
 	ANIM_trans_end
 		TRIS	89784 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/nvu/zpu_1_right_btn
+	ANIM_trans_begin	tu154b2/custom/buttons/nvu/zpu_1_right_btn_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0015	-0
 	ANIM_trans_end
 		TRIS	89838 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/nvu/zpu_2_right_btn
+	ANIM_trans_begin	tu154b2/custom/buttons/nvu/zpu_2_right_btn_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0015	-0
 	ANIM_trans_end
 		TRIS	89892 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/nvu/zpu_2_ctr_btn
+	ANIM_trans_begin	tu154b2/custom/buttons/nvu/zpu_2_ctr_btn_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0015	-0
 	ANIM_trans_end
 		TRIS	89946 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/nvu/zpu_2_left_btn
+	ANIM_trans_begin	tu154b2/custom/buttons/nvu/zpu_2_left_btn_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0015	-0
 	ANIM_trans_end
 		TRIS	90000 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/nvu/nvu_left_btn
+	ANIM_trans_begin	tu154b2/custom/buttons/nvu/nvu_left_btn_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0015	-0
 	ANIM_trans_end
 		TRIS	90054 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/nvu/nvu_ctr_btn
+	ANIM_trans_begin	tu154b2/custom/buttons/nvu/nvu_ctr_btn_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0015	-0
 	ANIM_trans_end
 		TRIS	90108 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/nvu/nvu_right_btn
+	ANIM_trans_begin	tu154b2/custom/buttons/nvu/nvu_right_btn_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0015	-0
 	ANIM_trans_end
 		TRIS	90162 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/button/console/wind_course_left
+	ANIM_trans_begin	tu154b2/custom/button/console/wind_course_left_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.001	-0
 	ANIM_trans_end
 		TRIS	90792 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/button/console/wind_course_ctr
+	ANIM_trans_begin	tu154b2/custom/button/console/wind_course_ctr_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.001	-0
 	ANIM_trans_end
 		TRIS	90846 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/button/console/wind_course_right
+	ANIM_trans_begin	tu154b2/custom/button/console/wind_course_right_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.001	-0
 	ANIM_trans_end
 		TRIS	90900 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/button/console/wind_spd_left
+	ANIM_trans_begin	tu154b2/custom/button/console/wind_spd_left_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.001	-0
 	ANIM_trans_end
 		TRIS	90954 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/button/console/wind_spd_ctr
+	ANIM_trans_begin	tu154b2/custom/button/console/wind_spd_ctr_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.001	-0
 	ANIM_trans_end
 		TRIS	91008 54
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/button/console/wind_spd_right
+	ANIM_trans_begin	tu154b2/custom/button/console/wind_spd_right_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.001	-0
 	ANIM_trans_end
@@ -481985,7 +481985,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.60760999	-1.8686	-21.5805	0.60760999	-1.8686	-21.5805
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_1_switch_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_1_switch_right_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -481995,7 +481995,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.63046002	-1.8686	-21.5805	0.63046002	-1.8686	-21.5805
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_2_switch_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_2_switch_right_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -482067,21 +482067,21 @@ ATTR_light_level	0	1		1000 3000
 					TRIS	92856 465
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/rsbn_control_strobe
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/rsbn_control_strobe_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	0.00722	-0.0035999999
 	ANIM_trans_end
 		TRIS	93321 144
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/rsbn_control_azimuth
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/rsbn_control_azimuth_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	0.00722	-0.0035999999
 	ANIM_trans_end
 		TRIS	93465 144
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/rsbn_control_distance
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/rsbn_control_distance_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	0.00722	-0.0035999999
 	ANIM_trans_end
@@ -482090,7 +482090,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	-0.19557001	-0.96929997	-21.001301	-0.19557001	-0.96929997	-21.001301
 			ANIM_rotate	1	0	0	-23.499864	-23.499864
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/buttons/ovhd/rsbn_ch_ten
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/buttons/ovhd/rsbn_ch_ten_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -482099,7 +482099,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	-0.14408	-0.96929997	-21.001301	-0.14408	-0.96929997	-21.001301
 			ANIM_rotate	1	0	0	156.50056	156.50056
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/buttons/ovhd/rsbn_ch_one
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/buttons/ovhd/rsbn_ch_one_anim
 			ANIM_rotate_key	0	60.000138
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -482166,7 +482166,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.1388	-2.0258701	-21.0033	0.1388	-2.0258701	-21.0033
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/nvu_power_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/nvu_power_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -482175,7 +482175,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.1595	-2.0258701	-21.0033	0.1595	-2.0258701	-21.0033
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/nvu_calc_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/nvu_calc_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -482184,7 +482184,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.17990001	-2.0258701	-21.0033	0.17990001	-2.0258701	-21.0033
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/nvu_corr_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/nvu_corr_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -482484,7 +482484,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.25152999	-1.12488	-21.412399	0.25152999	-1.12488	-21.412399
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/gear_lever
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/gear_lever_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	42.99991
 			ANIM_rotate_end
@@ -482494,7 +482494,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.25459999	-1.13393	-21.4219	-0.25459999	-1.13393	-21.4219
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/nosewheel_turn_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/nosewheel_turn_sel_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -482521,7 +482521,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.21383999	-1.11308	-21.404301	-0.21383999	-1.11308	-21.404301
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/slat_man
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/slat_man_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -482539,7 +482539,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.16425	-1.1126699	-21.4041	0.16425	-1.1126699	-21.4041
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/flaps_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/flaps_sel_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -482557,7 +482557,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.19069999	-1.12287	-21.412701	0.19069999	-1.12287	-21.412701
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/gears_retr_lock
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/gears_retr_lock_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -482575,7 +482575,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.2148	-1.1225899	-21.412399	0.2148	-1.1225899	-21.412399
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/gears_ext_3GS
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/gears_ext_3GS_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -482584,7 +482584,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.16760001	-1.10563	-21.3981	-0.16760001	-1.10563	-21.3981
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/landing_ext_set_L
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/landing_ext_set_L_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -482593,7 +482593,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.12495	-1.10563	-21.3981	-0.12495	-1.10563	-21.3981
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/landing_ext_set_R
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/landing_ext_set_R_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -482602,7 +482602,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.16962001	-1.13718	-21.424601	-0.16962001	-1.13718	-21.424601
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/landing_mode_set_L
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/landing_mode_set_L_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -482611,7 +482611,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.12932	-1.13718	-21.424101	-0.12932	-1.13718	-21.424101
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/landing_mode_set_R
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/landing_mode_set_R_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -482756,7 +482756,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 					TRIS	114084 75
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/misc/fuel_front_zero
+	ANIM_trans_begin	tu154b2/custom/buttons/misc/fuel_front_zero_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	0	-0.0040000002
 	ANIM_trans_end
@@ -482773,7 +482773,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	114309 39
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/misc/fuel_front_max
+	ANIM_trans_begin	tu154b2/custom/buttons/misc/fuel_front_max_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	0	-0.0040000002
 	ANIM_trans_end
@@ -482790,7 +482790,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	114489 48
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_summ_max
+	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_summ_max_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	0	-0
 	ANIM_trans_end
@@ -483021,7 +483021,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.39671999	-1.788	-21.591801	-0.39671999	-1.788	-21.591801
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_1_switch_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_1_switch_left_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -483030,7 +483030,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.37388	-1.788	-21.591801	-0.37388	-1.788	-21.591801
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_2_switch_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_2_switch_left_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	60.000138
 			ANIM_rotate_end
@@ -483690,7 +483690,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_rotate	0	1	0	-89.902235	-89.902235
 			ANIM_rotate	0	0	-1	89.721753	89.721753
 			ANIM_rotate	1	0	0	-90.180119	-90.180119
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/stab_manual
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/stab_manual_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	39.999903
 			ANIM_rotate_end
@@ -483701,7 +483701,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_rotate	0	1	0	-76.027489	-76.027489
 			ANIM_rotate	0	0	-1	-89.641539	-89.641539
 			ANIM_rotate	1	0	0	76.375274	76.375274
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/stab_setting
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/stab_setting_anim
 			ANIM_rotate_key	0	39.999903
 			ANIM_rotate_key	1	0
 			ANIM_rotate_key	2	-39.999903
@@ -483711,7 +483711,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 							ANIM_rotate	0	1	0	0.69671668	0.69671668
 							ANIM_rotate	0	0	-1	179.83083	179.83083
 							ANIM_rotate	1	0	0	0.0011459156	0.0011459156
-							ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/stab_setting
+							ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/stab_setting_anim
 							ANIM_rotate_key	0	-5.8000519
 							ANIM_rotate_key	1	0
 							ANIM_rotate_key	2	6.0000138
@@ -483725,7 +483725,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.036499999	-1.31998	-21.471701	0.036499999	-1.31998	-21.471701
 			ANIM_rotate	1	0	0	-39.99933	-39.99933
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/ail_trimm_sw
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/ail_trimm_sw_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	15.000035
 			ANIM_rotate_end
@@ -483734,7 +483734,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.086800002	-1.3304	-21.456499	0.086800002	-1.3304	-21.456499
 			ANIM_rotate	1	0	0	-14.99717	-14.99717
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/rudd_trimm_sw
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/rudd_trimm_sw_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	15.000035
 			ANIM_rotate_end
@@ -483752,7 +483752,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.1274	-1.33031	-21.4555	0.1274	-1.33031	-21.4555
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/contr_force_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/controll/contr_force_set_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -483761,7 +483761,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/auasp_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/auasp_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -483770,7 +483770,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/auasp_contr
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/auasp_contr_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -483779,7 +483779,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/uvid_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/uvid_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -483788,7 +483788,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/eup_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/eup_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -483797,7 +483797,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/agr_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/agr_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -483815,7 +483815,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.833599	0.01722	-0.90126002	-20.833599
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/bkk_contr
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/bkk_contr_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -483869,7 +483869,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90109998	-20.8333	0.01722	-0.90109998	-20.8333
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/bkk_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/bkk_on_anim
 			ANIM_rotate_key	0	60.000138
 			ANIM_rotate_key	1	0
 			ANIM_rotate_end
@@ -483878,7 +483878,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90109998	-20.8333	0.01722	-0.90109998	-20.8333
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sau_stu_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sau_stu_on_anim
 			ANIM_rotate_key	0	60.000138
 			ANIM_rotate_key	1	0
 			ANIM_rotate_end
@@ -483887,7 +483887,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90109998	-20.8333	0.01722	-0.90109998	-20.8333
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/pkp_left_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/pkp_left_on_anim
 			ANIM_rotate_key	0	60.000138
 			ANIM_rotate_key	1	0
 			ANIM_rotate_end
@@ -483896,7 +483896,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90109998	-20.8333	0.01722	-0.90109998	-20.8333
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/pkp_right_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/pkp_right_on_anim
 			ANIM_rotate_key	0	60.000138
 			ANIM_rotate_key	1	0
 			ANIM_rotate_end
@@ -483905,7 +483905,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90109998	-20.8333	0.01722	-0.90109998	-20.8333
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/mgv_contr
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/mgv_contr_anim
 			ANIM_rotate_key	0	60.000138
 			ANIM_rotate_key	1	0
 			ANIM_rotate_end
@@ -483914,7 +483914,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_on_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_on_1_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -483923,7 +483923,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_on_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_on_2_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -483932,7 +483932,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_heat
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_heat_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -483941,7 +483941,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_corr_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_corr_1_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -483950,7 +483950,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_corr_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/tks_corr_2_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -483959,7 +483959,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/curs_pnp_mode_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/curs_pnp_mode_1_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -483968,7 +483968,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/curs_pnp_mode_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/curs_pnp_mode_2_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -483977,7 +483977,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/svs_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/svs_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -483986,7 +483986,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/svs_heat
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/svs_heat_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -483995,13 +483995,13 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/var_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/var_right_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/svs_contr
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/svs_contr_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	0.00397	-0.00060999999
 	ANIM_trans_end
@@ -484010,7 +484010,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.2308	-0.91346002	-20.8829	-0.2308	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/curs_np_on_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/curs_np_on_1_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484019,7 +484019,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.19239999	-0.91346002	-20.8829	-0.19239999	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/curs_np_on_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/curs_np_on_2_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484028,7 +484028,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.0995	-0.91346002	-20.8829	-0.0995	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/rsbn_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/rsbn_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484037,7 +484037,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.076800004	-0.91346002	-20.8829	-0.076800004	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/rsbn_recon
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/rsbn_recon_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484046,7 +484046,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.0436	-0.91346002	-20.8829	-0.0436	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/rv5_1_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/rv5_1_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484055,7 +484055,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.0142	-0.91346002	-20.8829	-0.0142	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/rv5_2_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/rv5_2_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484064,7 +484064,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.0163	-0.91346002	-20.8829	0.0163	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vhf_1_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vhf_1_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484073,7 +484073,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.044199999	-0.91346002	-20.8829	0.044199999	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vhf_2_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vhf_2_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484082,7 +484082,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.1158	-0.91346002	-20.8829	0.1158	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/stabil_ga_main
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/stabil_ga_main_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484091,7 +484091,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.1656	-0.91346002	-20.8829	0.1656	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/stabil_ga_reserv
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/stabil_ga_reserv_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484100,7 +484100,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.1891	-0.91346002	-20.8829	0.1891	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/micron_1_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/micron_1_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484109,7 +484109,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.2121	-0.91346002	-20.8829	0.2121	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/micron_2_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/micron_2_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484118,7 +484118,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.2359	-0.91346002	-20.8829	0.2359	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/spu_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/spu_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484127,14 +484127,14 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.259	-0.91346002	-20.8829	0.259	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sgs_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sgs_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
 					TRIS	148425 168
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/tks_signal_off
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/tks_signal_off_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	0.00397	-0.00060999999
 	ANIM_trans_end
@@ -484143,7 +484143,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.034279998	-0.93655002	-20.943399	-0.034279998	-0.93655002	-20.943399
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/diss_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/diss_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484152,7 +484152,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.01198	-0.93655002	-20.943399	-0.01198	-0.93655002	-20.943399
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/diss_mode
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/diss_mode_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484179,7 +484179,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.016620001	-0.93655002	-20.943399	0.016620001	-0.93655002	-20.943399
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/nvu_calc_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/nvu_calc_set_anim
 			ANIM_rotate_key	-1	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484188,7 +484188,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.3545	-0.98806	-21.054899	-0.3545	-0.98806	-21.054899
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vent_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vent_1_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484197,7 +484197,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.33140001	-0.98806	-21.054899	-0.33140001	-0.98806	-21.054899
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sign_belts
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sign_belts_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484206,7 +484206,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.3087	-0.98806	-21.054899	-0.3087	-0.98806	-21.054899
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sign_nosmoke
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sign_nosmoke_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484215,7 +484215,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.27919999	-0.98806	-21.054899	-0.27919999	-0.98806	-21.054899
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sign_exit
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sign_exit_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484224,7 +484224,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.3017	-0.93444002	-20.9387	0.3017	-0.93444002	-20.9387
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/window_heat_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/window_heat_2_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -484233,7 +484233,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.30691001	-0.95043999	-20.974199	0.30691001	-0.95043999	-20.974199
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/pitot_heat_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/pitot_heat_1_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -484242,7 +484242,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.32980999	-0.95043999	-20.974199	0.32980999	-0.95043999	-20.974199
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/pitot_heat_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/pitot_heat_2_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -484251,7 +484251,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.35271001	-0.95043999	-20.974199	0.35271001	-0.95043999	-20.974199
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/pitot_heat_3
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/pitot_heat_3_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -484265,7 +484265,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 				ANIM_begin
 				ANIM_trans	0.31806001	-1.00168	-21.090401	0.31806001	-1.00168	-21.090401
 				ANIM_rotate	0	0	-1	90.00021	90.00021
-				ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vent_2
+				ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/vent_2_anim
 				ANIM_rotate_key	0	30.000069
 				ANIM_rotate_key	1	-30.000069
 				ANIM_rotate_end
@@ -484275,7 +484275,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.31850001	-0.98644	-21.056801	0.31850001	-0.98644	-21.056801
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ushdb_mode_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ushdb_mode_1_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484284,7 +484284,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.34819999	-0.98644	-21.056801	0.34819999	-0.98644	-21.056801
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ushdb_mode_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ushdb_mode_2_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484302,7 +484302,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.14120001	-1.00475	-21.078699	-0.14120001	-1.00475	-21.078699
 			ANIM_rotate	1	0	0	-23.999483	-23.999483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_mode
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_mode_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	3	100.00004
 			ANIM_rotate_end
@@ -484312,7 +484312,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.19497	-1.00475	-21.078699	0.19497	-1.00475	-21.078699
 			ANIM_rotate	1	0	0	-23.999483	-23.999483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_mode
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_mode_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	3	100.00004
 			ANIM_rotate_end
@@ -484322,7 +484322,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.17	-1.01631	-21.100201	-0.17	-1.01631	-21.100201
 			ANIM_rotate	1	0	0	-113.99969	-113.99969
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_channel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_1_channel_anim
 			ANIM_rotate_key	0	39.999903
 			ANIM_rotate_key	1	-39.999903
 			ANIM_rotate_end
@@ -484331,14 +484331,14 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.1664	-1.01631	-21.100201	0.1664	-1.01631	-21.100201
 			ANIM_rotate	1	0	0	-113.99969	-113.99969
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_channel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/ark_2_channel_anim
 			ANIM_rotate_key	0	39.999903
 			ANIM_rotate_key	1	-39.999903
 			ANIM_rotate_end
 					TRIS	152859 168
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/ark_1_ramka
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/ark_1_ramka_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	0.0026400001	-0.0016899999
 	ANIM_trans_end
@@ -484359,7 +484359,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 		TRIS	153609 72
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/ark_2_ramka
+	ANIM_trans_begin	tu154b2/custom/buttons/ovhd/ark_2_ramka_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	0.0026400001	-0.0016899999
 	ANIM_trans_end
@@ -484452,7 +484452,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	-0.12105	-1.93379	-21.4837	-0.12105	-1.93379	-21.4837
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/buster_on_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/buster_on_1_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484461,7 +484461,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	-0.10135	-1.93379	-21.4837	-0.10135	-1.93379	-21.4837
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/buster_on_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/buster_on_2_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484470,7 +484470,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	-0.081150003	-1.93379	-21.4837	-0.081150003	-1.93379	-21.4837
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/buster_on_3
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/buster_on_3_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -484488,7 +484488,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	-0.14285	-1.9611501	-21.3652	-0.14285	-1.9611501	-21.3652
 			ANIM_rotate	1	0	0	-162.0021	-162.0021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_zpu_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_zpu_sel_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -484497,7 +484497,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	-0.182	-1.99212	-21.276699	-0.182	-1.99212	-21.276699
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_nav_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_nav_on_anim
 			ANIM_rotate_key	0	24.999867
 			ANIM_rotate_key	1	-24.999867
 			ANIM_rotate_end
@@ -484506,7 +484506,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	-0.11688	-1.9918801	-21.276699	-0.11688	-1.9918801	-21.276699
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_landing_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_landing_on_anim
 			ANIM_rotate_key	0	35.000273
 			ANIM_rotate_key	1	-35.000273
 			ANIM_rotate_end
@@ -484515,7 +484515,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	-0.14875001	-2.00776	-21.2286	-0.14875001	-2.00776	-21.2286
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_needles_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_needles_on_anim
 			ANIM_rotate_key	0	24.999867
 			ANIM_rotate_key	1	-24.999867
 			ANIM_rotate_end
@@ -484524,14 +484524,14 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	0.16492	-1.96175	-21.366199	0.16492	-1.96175	-21.366199
 			ANIM_rotate	1	0	0	-164.00172	-164.00172
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_speed_mode
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_speed_mode_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
 					TRIS	159483 432
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/switchers/console/absu_speed_change
+	ANIM_trans_begin	tu154b2/custom/switchers/console/absu_speed_change_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	0.00089999998	-0.0027999999
 	ANIM_trans_end
@@ -484540,7 +484540,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	0.14162999	-1.99676	-21.264799	0.14162999	-1.99676	-21.264799
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_speed_off
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_speed_off_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	24.999867
 			ANIM_rotate_end
@@ -484549,7 +484549,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	0.19118001	-1.9965	-21.266001	0.19118001	-1.9965	-21.266001
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_speed_us_right_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_speed_us_right_left_anim
 			ANIM_rotate_key	0	24.999867
 			ANIM_rotate_key	1	-24.999867
 			ANIM_rotate_end
@@ -484567,14 +484567,14 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 					TRIS	161265 324
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/console/absu_speed_test_1
+	ANIM_trans_begin	tu154b2/custom/buttons/console/absu_speed_test_1_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0038000001	-0.0012000001
 	ANIM_trans_end
 		TRIS	161589 72
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/console/absu_speed_test_2
+	ANIM_trans_begin	tu154b2/custom/buttons/console/absu_speed_test_2_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0038000001	-0.0013
 	ANIM_trans_end
@@ -484584,7 +484584,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_trans	-0.17573	-2.0297	-21.046	-0.17573	-2.0297	-21.046
 			ANIM_rotate	0	1	0	90.00021	90.00021
 			ANIM_rotate	1	0	0	-179.99985	-179.99985
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_turn_handle
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_turn_handle_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	3.0000069
 			ANIM_rotate_end
@@ -484602,7 +484602,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	-0.18279	-2.0297101	-20.9849	-0.18279	-2.0297101	-20.9849
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_roll_ch_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_roll_ch_on_anim
 			ANIM_rotate_key	0	24.999867
 			ANIM_rotate_key	1	-24.999867
 			ANIM_rotate_end
@@ -484611,7 +484611,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	-0.11243	-2.02985	-20.984699	-0.11243	-2.02985	-20.984699
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_pitch_ch_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_pitch_ch_on_anim
 			ANIM_rotate_key	0	24.999867
 			ANIM_rotate_key	1	-24.999867
 			ANIM_rotate_end
@@ -484620,7 +484620,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	-0.1481	-2.04281	-20.9891	-0.1481	-2.04281	-20.9891
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_smooth_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_smooth_on_anim
 			ANIM_rotate_key	0	35.000273
 			ANIM_rotate_key	1	-35.000273
 			ANIM_rotate_end
@@ -484642,7 +484642,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 					TRIS	164655 6
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/console/absu_arrest
+	ANIM_trans_begin	tu154b2/custom/buttons/console/absu_arrest_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0020000001	-0
 	ANIM_trans_end
@@ -484679,7 +484679,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	-0.10518	-2.11975	-20.9111	-0.10518	-2.11975	-20.9111
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/emerg_elev_trimm
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/emerg_elev_trimm_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -484695,7 +484695,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 					TRIS	165897 528
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/console/radio
+	ANIM_trans_begin	tu154b2/custom/buttons/console/radio_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0	-0.0040000002	-0
 	ANIM_trans_end
@@ -484704,7 +484704,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	0.27351001	-0.93444002	-20.9387	0.27351001	-0.93444002	-20.9387
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/window_heat_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/window_heat_1_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -484713,7 +484713,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/eng_panel_flood 3000
 			ANIM_begin
 			ANIM_trans	0.32690001	-0.93444002	-20.9387	0.32690001	-0.93444002	-20.9387
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/window_heat_3
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/window_heat_3_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -484842,7 +484842,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.16964	-1.99694	-21.264601	0.16964	-1.99694	-21.264601
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_speed_prepare
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/console/absu_speed_prepare_anim
 			ANIM_rotate_key	0	24.999867
 			ANIM_rotate_key	1	-24.999867
 			ANIM_rotate_end
@@ -484906,7 +484906,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.41029	-1.77452	-21.575701	-0.41029	-1.77452	-21.575701
 			ANIM_rotate	1	0	0	82.000001	82.000001
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_1_switch_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_1_switch_left_anim
 			ANIM_rotate_key	1	45.000104
 			ANIM_rotate_key	3	-45.000104
 			ANIM_rotate_end
@@ -484916,7 +484916,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_begin
 			ANIM_trans	-0.36576	-1.77696	-21.592699	-0.36576	-1.77696	-21.592699
 			ANIM_rotate	1	0	0	82.000001	82.000001
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_2_switch_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_2_switch_left_anim
 			ANIM_rotate_key	2	134.99974
 			ANIM_rotate_key	4	224.99996
 			ANIM_rotate_end
@@ -484944,7 +484944,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.59380001	-1.85514	-21.5653	0.59380001	-1.85514	-21.5653
 			ANIM_rotate	1	0	0	82.000001	82.000001
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_1_switch_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_1_switch_right_anim
 			ANIM_rotate_key	1	45.000104
 			ANIM_rotate_key	3	-45.000104
 			ANIM_rotate_end
@@ -484954,7 +484954,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 			ANIM_begin
 			ANIM_trans	0.63832998	-1.8575799	-21.5823	0.63832998	-1.8575799	-21.5823
 			ANIM_rotate	1	0	0	82.000001	82.000001
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_2_switch_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/gauges/compas/source_2_switch_right_anim
 			ANIM_rotate_key	2	134.99974
 			ANIM_rotate_key	4	224.99996
 			ANIM_rotate_end
@@ -485005,7 +485005,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 				ANIM_begin
 				ANIM_trans	-0.17555	-1.62739	-21.611099	-0.17555	-1.62739	-21.611099
 				ANIM_rotate	1	0	0	172.00021	172.00021
-				ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ZK_select
+				ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ZK_select_anim
 				ANIM_rotate_key	0	30.000069
 				ANIM_rotate_key	1	-30.000069
 				ANIM_rotate_end
@@ -485335,7 +485335,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_rotate	0	1	0	-0.0011459156	-0.0011459156
 			ANIM_rotate	0	0	-1	0.26929016	0.26929016
 			ANIM_rotate	1	0	0	-0.5660823	-0.5660823
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/ovhd_panel_int_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/ovhd_panel_int_set_anim
 			ANIM_rotate_key	0	90.000207
 			ANIM_rotate_key	5	0
 			ANIM_rotate_key	10	-90.000207
@@ -485348,7 +485348,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_rotate	0	1	0	19.832361	19.832361
 			ANIM_rotate	0	0	-1	89.973854	89.973854
 			ANIM_rotate	1	0	0	19.844393	19.844393
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/day_night_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/day_night_set_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -485359,7 +485359,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_rotate	0	1	0	19.920024	19.920024
 			ANIM_rotate	0	0	-1	89.973854	89.973854
 			ANIM_rotate	1	0	0	19.931483	19.931483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/tail_light_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/tail_light_set_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -485370,7 +485370,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_rotate	0	1	0	19.957839	19.957839
 			ANIM_rotate	0	0	-1	89.974427	89.974427
 			ANIM_rotate	1	0	0	19.962423	19.962423
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/wing_light_right_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/wing_light_right_set_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -485381,7 +485381,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_rotate	0	1	0	19.920024	19.920024
 			ANIM_rotate	0	0	-1	89.973854	89.973854
 			ANIM_rotate	1	0	0	19.931483	19.931483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/wing_light_left_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/wing_light_left_set_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -485392,7 +485392,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_rotate	0	1	0	19.832361	19.832361
 			ANIM_rotate	0	0	-1	89.973854	89.973854
 			ANIM_rotate	1	0	0	19.844393	19.844393
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/strobe_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/strobe_set_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -485403,7 +485403,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_rotate	0	1	0	19.920024	19.920024
 			ANIM_rotate	0	0	-1	89.973854	89.973854
 			ANIM_rotate	1	0	0	19.931483	19.931483
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/nav_lights_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/nav_lights_set_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -485414,7 +485414,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/mid_left_panel_int 3000
 			ANIM_rotate	0	1	0	0.01031324	0.01031324
 			ANIM_rotate	0	0	-1	0.90068965	0.90068965
 			ANIM_rotate	1	0	0	1.3315539	1.3315539
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/mid_left_panel_int_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/mid_left_panel_int_set_anim
 			ANIM_rotate_key	0	90.000207
 			ANIM_rotate_key	5	0
 			ANIM_rotate_key	10	-90.000207
@@ -485449,7 +485449,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_rotate	0	1	0	-71.558418	-71.558418
 			ANIM_rotate	0	0	-1	-71.558418	-71.558418
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/spu_2_source
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/spu_2_source_anim
 			ANIM_rotate_key	0	75.000176
 			ANIM_rotate_key	1	45.000104
 			ANIM_rotate_end
@@ -485472,7 +485472,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_rotate	0	1	0	75.962172	75.962172
 			ANIM_rotate	0	0	-1	167.61766	167.61766
 			ANIM_rotate	1	0	0	9.6824138	9.6824138
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/right_panel_int_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/right_panel_int_set_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	5.5	90.000207
 			ANIM_rotate_end
@@ -485490,7 +485490,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 					TRIS	181458 168
 			ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/controll/emerg_gear_ext
+	ANIM_trans_begin	tu154b2/custom/controll/emerg_gear_ext_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	-0.052099999	0.082999997	0.0198
 	ANIM_trans_end
@@ -485586,7 +485586,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	184413 522
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_front
+	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_front_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.00245	-0.00013	-0.00070999999
 	ANIM_trans_end
@@ -485598,7 +485598,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_rotate	0	1	0	71.981834	71.981834
 			ANIM_rotate	0	0	-1	-115.91566	-115.91566
 			ANIM_rotate	1	0	0	-48.891635	-48.891635
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/landing_light_off
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/landing_light_off_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	69.999972
 			ANIM_rotate_end
@@ -485609,7 +485609,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_rotate	0	1	0	-1.2862903	-1.2862903
 			ANIM_rotate	0	0	-1	-17.610431	-17.610431
 			ANIM_rotate	1	0	0	8.2889804	8.2889804
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/right_pkp_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/right_pkp_set_anim
 			ANIM_rotate_key	0	90.000207
 			ANIM_rotate_key	5	0
 			ANIM_rotate_key	10	-90.000207
@@ -485632,7 +485632,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_rotate	0	1	0	72.66881	72.66881
 			ANIM_rotate	0	0	-1	72.66881	72.66881
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/spu_1_source
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/spu_1_source_anim
 			ANIM_rotate_key	0	75.000176
 			ANIM_rotate_key	1	45.000104
 			ANIM_rotate_end
@@ -485643,7 +485643,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_rotate	0	1	0	84.054627	84.054627
 			ANIM_rotate	0	0	-1	-11.938149	-11.938149
 			ANIM_rotate	1	0	0	-166.7651	-166.7651
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/mid_right_panel_int_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/mid_right_panel_int_set_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	5	90.000207
 			ANIM_rotate_end
@@ -485654,7 +485654,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_rotate	0	1	0	84.056346	84.056346
 			ANIM_rotate	0	0	-1	-11.938149	-11.938149
 			ANIM_rotate	1	0	0	-166.76567	-166.76567
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/left_panel_int_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/left_panel_int_set_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	5	90.000207
 			ANIM_rotate_end
@@ -485696,7 +485696,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_rotate	0	1	0	-17.6683	-17.6683
 			ANIM_rotate	0	0	-1	-17.6683	-17.6683
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/wiper_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/wiper_left_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -485707,7 +485707,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 			ANIM_rotate	0	1	0	0.67666316	0.67666316
 			ANIM_rotate	0	0	-1	18.997562	18.997562
 			ANIM_rotate	1	0	0	4.0433632	4.0433632
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/left_pkp_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/left_pkp_set_anim
 			ANIM_rotate_key	0	90.000207
 			ANIM_rotate_key	5	0
 			ANIM_rotate_key	10	-90.000207
@@ -485822,7 +485822,7 @@ ATTR_light_level	0	1		1000 3000
 		TRIS	191181 12
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/starter_stop
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/starter_stop_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0027900001	0	0.00001
 	ANIM_trans_end
@@ -485830,7 +485830,7 @@ ATTR_light_level	0	1		1000 3000
 		TRIS	191193 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_tank4_zero
+	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_tank4_zero_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	0	-0
 	ANIM_trans_end
@@ -485848,7 +485848,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	191547 39
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_tank4_max
+	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_tank4_max_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	0	-0
 	ANIM_trans_end
@@ -485865,7 +485865,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	191727 48
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_tank2_zero
+	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_tank2_zero_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	0	-0
 	ANIM_trans_end
@@ -485882,7 +485882,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	191925 39
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_tank2_max
+	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_tank2_max_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	0	-0
 	ANIM_trans_end
@@ -485899,7 +485899,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	192105 48
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_tank3_zero
+	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_tank3_zero_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	0	-0
 	ANIM_trans_end
@@ -485916,7 +485916,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	192294 48
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_tank3_max
+	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_tank3_max_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	0	-0
 	ANIM_trans_end
@@ -485933,7 +485933,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	192483 48
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_summ_zero
+	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_summ_zero_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	0	-0
 	ANIM_trans_end
@@ -485950,7 +485950,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	192672 48
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_summ_max
+	ANIM_trans_begin	tu154b2/custom/buttons/fuel/fuel_meter_summ_max_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	0	-0
 	ANIM_trans_end
@@ -485981,7 +485981,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	193719 522
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_upper_gear
+	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_upper_gear_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0016	0.0035999999	-0.00060000003
 	ANIM_trans_end
@@ -485989,35 +485989,35 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	194241 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_msrp
+	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_msrp_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	0	-0
 	ANIM_trans_end
 		TRIS	194445 72
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_engines
+	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_engines_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	-0.00069999998	-0
 	ANIM_trans_end
 		TRIS	194517 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_hydro
+	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_hydro_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	0	-0
 	ANIM_trans_end
 		TRIS	194721 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/srd_buzzer_test
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/srd_buzzer_test_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.003	0.0026	-0
 	ANIM_trans_end
 		TRIS	194925 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/soi21_test
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/soi21_test_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.003	0.0026	-0
 	ANIM_trans_end
@@ -486045,56 +486045,56 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	196317 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/hydro/qty_test_12
+	ANIM_trans_begin	tu154b2/custom/buttons/hydro/qty_test_12_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	-0.00069999998	-0
 	ANIM_trans_end
 		TRIS	196521 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/hydro/qty_test_3
+	ANIM_trans_begin	tu154b2/custom/buttons/hydro/qty_test_3_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0040000002	-0.00069999998	-0
 	ANIM_trans_end
 		TRIS	196725 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/hydro/accum_fill
+	ANIM_trans_begin	tu154b2/custom/buttons/hydro/accum_fill_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0038999999	-0.00069999998	-0
 	ANIM_trans_end
 		TRIS	196929 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/starter_start
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/starter_start_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0027900001	0	0.00001
 	ANIM_trans_end
 		TRIS	197133 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/flight_start_1
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/flight_start_1_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0028899999	0	0.00001
 	ANIM_trans_end
 		TRIS	197337 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/flight_start_2
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/flight_start_2_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0027900001	0	0.00001
 	ANIM_trans_end
 		TRIS	197541 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/flight_start_3
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/flight_start_3_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0037	0	0.0015
 	ANIM_trans_end
 		TRIS	197745 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_doors
+	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_doors_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0020000001	0	-0
 	ANIM_trans_end
@@ -486157,28 +486157,28 @@ ATTR_light_level	0	1		tu154b2/custom/lights/left_panel_int 3000
 		TRIS	199581 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_pa56
+	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_pa56_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.003	0.0026	-0
 	ANIM_trans_end
 		TRIS	199785 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/fire_ext_3
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/fire_ext_3_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0031000001	0.0026	-0
 	ANIM_trans_end
 		TRIS	199989 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/fire_ext_2
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/fire_ext_2_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0031000001	0.0026	-0
 	ANIM_trans_end
 		TRIS	200193 204
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_fire_panel
+	ANIM_trans_begin	tu154b2/custom/buttons/lamp_test_fire_panel_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0031000001	0.0026	-0
 	ANIM_trans_end
@@ -486311,7 +486311,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.77656001	-1.04756	-19.1348	0.77656001	-1.04756	-19.1348
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/azs_panel_flood_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/azs_panel_flood_set_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486320,7 +486320,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.77656001	-1.04756	-19.1049	0.77656001	-1.04756	-19.1049
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/cabinl_flood_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/cabinl_flood_set_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486329,7 +486329,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.77656001	-1.04756	-19.0749	0.77656001	-1.04756	-19.0749
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/day_night_set_eng
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/day_night_set_eng_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486338,7 +486338,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.81287003	-1.09057	-19.1663	0.81287003	-1.09057	-19.1663
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/cargo_light_1_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/cargo_light_1_set_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486347,7 +486347,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.81287003	-1.09057	-19.140301	0.81287003	-1.09057	-19.140301
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/cargo_light_2_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/cargo_light_2_set_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486365,7 +486365,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.81287003	-1.09057	-19.0884	0.81287003	-1.09057	-19.0884
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/gear_nacelle_light_set
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/lights/gear_nacelle_light_set_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486587,7 +486587,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.83816999	-1.68319	-19.253901	0.83816999	-1.68319	-19.253901
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/tail_temp_signal
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/tail_temp_signal_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486596,7 +486596,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.66356999	-0.76966	-19.180401	0.66356999	-0.76966	-19.180401
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_main_switch
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_main_switch_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486605,7 +486605,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.68760002	-0.86360002	-19.208599	0.68760002	-0.86360002	-19.208599
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_date_ten
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_date_ten_anim
 			ANIM_rotate_key	0	0.049847328
 			ANIM_rotate_key	1	36.000083
 			ANIM_rotate_end
@@ -486615,7 +486615,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.68760002	-0.86360002	-19.193001	0.68760002	-0.86360002	-19.193001
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_date_one
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_date_one_anim
 			ANIM_rotate_key	0	0.025210143
 			ANIM_rotate_key	1	37.100163
 			ANIM_rotate_end
@@ -486624,7 +486624,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.68760002	-0.86360002	-19.179199	0.68760002	-0.86360002	-19.179199
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_month_ten
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_month_ten_anim
 			ANIM_rotate_key	0	0.049847328
 			ANIM_rotate_key	1	35.200234
 			ANIM_rotate_end
@@ -486633,7 +486633,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.68760002	-0.86360002	-19.165001	0.68760002	-0.86360002	-19.165001
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_month_one
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_month_one_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	36.29974
 			ANIM_rotate_end
@@ -486642,7 +486642,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.68760002	-0.86360002	-19.1502	0.68760002	-0.86360002	-19.1502
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_year_ten
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_year_ten_anim
 			ANIM_rotate_key	0	0.040107044
 			ANIM_rotate_key	1	35.200234
 			ANIM_rotate_end
@@ -486651,7 +486651,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.68760002	-0.86360002	-19.136	0.68760002	-0.86360002	-19.136
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_year_one
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_year_one_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	36.700239
 			ANIM_rotate_end
@@ -486660,7 +486660,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.68760002	-0.86360002	-19.1215	0.68760002	-0.86360002	-19.1215
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_route_hun
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_route_hun_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	37.500088
 			ANIM_rotate_end
@@ -486669,7 +486669,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.68760002	-0.86360002	-19.1073	0.68760002	-0.86360002	-19.1073
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_route_ten
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_route_ten_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	35.600158
 			ANIM_rotate_end
@@ -486678,7 +486678,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.68760002	-0.86360002	-19.0933	0.68760002	-0.86360002	-19.0933
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_route_one
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_route_one_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	36.400008
 			ANIM_rotate_end
@@ -486687,7 +486687,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.66737002	-0.89774001	-19.1891	0.66737002	-0.89774001	-19.1891
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_mlp_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_mlp_1_anim
 			ANIM_rotate_key	0	12.000028
 			ANIM_rotate_key	1	-12.000028
 			ANIM_rotate_end
@@ -486697,7 +486697,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.66737002	-0.89774001	-19.157301	0.66737002	-0.89774001	-19.157301
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_mlp_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_mlp_2_anim
 			ANIM_rotate_key	0	12.000028
 			ANIM_rotate_key	1	-12.000028
 			ANIM_rotate_end
@@ -486706,7 +486706,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.66737002	-0.89774001	-19.124901	0.66737002	-0.89774001	-19.124901
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_night_day
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/msrp_night_day_anim
 			ANIM_rotate_key	0	12.000028
 			ANIM_rotate_key	1	-12.000028
 			ANIM_rotate_end
@@ -486715,7 +486715,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.74545997	-1.01054	-19.3689	0.74545997	-1.01054	-19.3689
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/srd_buzzer
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/srd_buzzer_anim
 			ANIM_rotate_key	0	60.000138
 			ANIM_rotate_key	1	0
 			ANIM_rotate_end
@@ -486733,7 +486733,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.81168002	-1.08887	-19.373199	0.81168002	-1.08887	-19.373199
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/fuel_buzzer
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/fuel_buzzer_anim
 			ANIM_rotate_key	0	60.000138
 			ANIM_rotate_key	1	0
 			ANIM_rotate_end
@@ -486751,7 +486751,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.77250999	-1.04334	-19.308001	0.77250999	-1.04334	-19.308001
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/soi21_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/soi21_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486760,7 +486760,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.78201002	-1.05432	-19.313801	0.78201002	-1.05432	-19.313801
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/antiice_slats
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/antiice_slats_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486769,7 +486769,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.78201002	-1.05432	-19.287001	0.78201002	-1.05432	-19.287001
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/antiice_eng_1
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/antiice_eng_1_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486778,7 +486778,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.78201002	-1.05432	-19.2617	0.78201002	-1.05432	-19.2617
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/antiice_eng_2
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/antiice_eng_2_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486787,7 +486787,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.78201002	-1.05432	-19.2356	0.78201002	-1.05432	-19.2356
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/antiice_eng_3
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/antiice_eng_3_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486796,7 +486796,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.78201002	-1.05432	-19.1959	0.78201002	-1.05432	-19.1959
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/antiice_wing
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/antiice_wing_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486855,7 +486855,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86619997	-1.2602299	-20.183399	0.86619997	-1.2602299	-20.183399
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus115_volt_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus115_volt_sel_anim
 			ANIM_rotate_key	0	134.99974
 			ANIM_rotate_key	1	105.00025
 			ANIM_rotate_end
@@ -486865,7 +486865,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86619997	-1.2602299	-20.121201	0.86619997	-1.2602299	-20.121201
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus115_volt_phase_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus115_volt_phase_sel_anim
 			ANIM_rotate_key	0	32.000266
 			ANIM_rotate_key	1	0
 			ANIM_rotate_end
@@ -486874,7 +486874,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86619997	-1.2602299	-20.059	0.86619997	-1.2602299	-20.059
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus115_amp_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus115_amp_sel_anim
 			ANIM_rotate_key	0	39.999903
 			ANIM_rotate_key	1	12.999839
 			ANIM_rotate_end
@@ -486883,7 +486883,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86619997	-1.2602299	-19.996799	0.86619997	-1.2602299	-19.996799
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus115_amp_phase_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus115_amp_phase_sel_anim
 			ANIM_rotate_key	0	32.000266
 			ANIM_rotate_key	1	0
 			ANIM_rotate_end
@@ -486892,7 +486892,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86641997	-1.3235101	-20.198299	0.86641997	-1.3235101	-20.198299
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/gen_1_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/gen_1_on_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -486910,7 +486910,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86641997	-1.3235101	-20.148701	0.86641997	-1.3235101	-20.148701
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/gen_2_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/gen_2_on_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -486919,7 +486919,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86641997	-1.3235101	-20.097401	0.86641997	-1.3235101	-20.097401
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/gen_3_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/gen_3_on_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -486928,7 +486928,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86633998	-1.32243	-20.1485	0.86633998	-1.32243	-20.1485
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/emerg_inv115
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/emerg_inv115_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	67.999779
 			ANIM_rotate_end
@@ -486956,7 +486956,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.84309	-1.42478	-20.183701	0.84309	-1.42478	-20.183701
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus36_volt_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus36_volt_sel_anim
 			ANIM_rotate_key	0	164.99982
 			ANIM_rotate_key	1	134.99974
 			ANIM_rotate_end
@@ -486966,7 +486966,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86676002	-1.4258699	-20.1325	0.86676002	-1.4258699	-20.1325
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/pts250_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/pts250_sel_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486975,7 +486975,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86638999	-1.5081199	-20.180201	0.86638999	-1.5081199	-20.180201
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus36_tr_left_to_right
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus36_tr_left_to_right_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486984,7 +486984,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86638999	-1.5081199	-20.180201	0.86638999	-1.5081199	-20.180201
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus36_tr_right_to_left
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus36_tr_right_to_left_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -486993,7 +486993,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86624998	-1.32245	-20.2374	0.86624998	-1.32245	-20.2374
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/pts250_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/pts250_on_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	67.999779
 			ANIM_rotate_end
@@ -487002,7 +487002,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86624998	-1.32245	-20.236799	0.86624998	-1.32245	-20.236799
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/pts250_mode
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/pts250_mode_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	67.999779
 			ANIM_rotate_end
@@ -487038,7 +487038,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.84309	-1.50081	-20.0627	0.84309	-1.50081	-20.0627
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus27_amp2_sel
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus27_amp2_sel_anim
 			ANIM_rotate_key	0	79.999806
 			ANIM_rotate_key	1	35.000273
 			ANIM_rotate_key	3	-30.000069
@@ -487053,7 +487053,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
 							ANIM_begin
-							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus27_vu1
+							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus27_vu1_anim
 							ANIM_rotate_key	0	0
 							ANIM_rotate_key	1	30.000069
 							ANIM_rotate_end
@@ -487068,7 +487068,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
 							ANIM_begin
-							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus27_vu2
+							ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bus27_vu2_anim
 							ANIM_rotate_key	0	0
 							ANIM_rotate_key	1	30.000069
 							ANIM_rotate_end
@@ -487078,7 +487078,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86663002	-1.4659801	-20.0215	0.86663002	-1.4659801	-20.0215
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bat1_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bat1_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -487087,7 +487087,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86633998	-1.50723	-20.0215	0.86633998	-1.50723	-20.0215
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bat3_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bat3_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -487096,7 +487096,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86637998	-1.4659801	-19.997601	0.86637998	-1.4659801	-19.997601
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bat2_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bat2_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -487105,7 +487105,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86637998	-1.5072401	-19.997601	0.86637998	-1.5072401	-19.997601
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bat4_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/bat4_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -487123,7 +487123,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86070001	-1.56346	-20.202801	0.86070001	-1.56346	-20.202801
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/apu_main_switch
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/apu_main_switch_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -487132,7 +487132,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.86070001	-1.56346	-20.1765	0.86070001	-1.56346	-20.1765
 			ANIM_rotate	1	0	0	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/apu_start_mode
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/apu_start_mode_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -487141,7 +487141,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.85092998	-1.61535	-20.1908	0.85092998	-1.61535	-20.1908
 			ANIM_rotate	1	0	0	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/apu_air_bleed
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/eng/apu_air_bleed_anim
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	1	30.000069
 			ANIM_rotate_end
@@ -487309,7 +487309,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_end
 	ANIM_end
 	ANIM_begin
-	ANIM_trans_begin	tu154b2/custom/buttons/eng/reserv_pump_test
+	ANIM_trans_begin	tu154b2/custom/buttons/eng/reserv_pump_test_anim
 	ANIM_trans_key	0	0	0	-0
 	ANIM_trans_key	1	0.0027900001	0	0.00001
 	ANIM_trans_end
@@ -487323,7 +487323,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.01722	-0.90126002	-20.8337	0.01722	-0.90126002	-20.8337
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/kln_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/kln_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -487336,7 +487336,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.2823	-0.91346002	-20.8829	0.2823	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sd75_1_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sd75_1_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -487349,7 +487349,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.30489999	-0.91346002	-20.8829	0.30489999	-0.91346002	-20.8829
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sd75_2_on
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/sd75_2_on_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -487362,7 +487362,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.26874	-0.98667002	-21.056601	0.26874	-0.98667002	-21.056601
 			ANIM_rotate	0	0	-1	90.00021	90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/arm406
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/ovhd/arm406_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -487375,7 +487375,7 @@ ATTR_light_level	0	1		1000 3000
 			ANIM_begin
 			ANIM_trans	0.11222	-1.5757999	-21.619301	0.11222	-1.5757999	-21.619301
 			ANIM_rotate	0	0	-1	-90.00021	-90.00021
-			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/nav_select
+			ANIM_rotate_begin	0	1	-0	tu154b2/custom/switchers/nav_select_anim
 			ANIM_rotate_key	0	30.000069
 			ANIM_rotate_key	1	-30.000069
 			ANIM_rotate_end
@@ -487559,7 +487559,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 	ANIM_end
 	ANIM_begin
 	ANIM_trans	0.80681998	-1.08788	-20.2924	0.80681998	-1.08788	-20.2924
-	ANIM_rotate_begin	-0.74033314	-0.67220861	-0.0065079075	tu154b2/custom/switchers/spu_3_source
+	ANIM_rotate_begin	-0.74033314	-0.67220861	-0.0065079075	tu154b2/custom/switchers/spu_3_source_anim
 	ANIM_rotate_key	0	0
 	ANIM_rotate_key	1	-30.00007
 	ANIM_rotate_end
@@ -487583,7 +487583,7 @@ ATTR_light_level	0	1		tu154b2/custom/lights/right_panel_int 3000
 	ANIM_end
 	ANIM_begin
 	ANIM_trans	0.84632999	-1.59043	-19.128981	0.84632999	-1.59043	-19.128981
-	ANIM_rotate_begin	0.98962498	-0.14025334	-0.031168487	tu154b2/custom/switchers/spu_4_source
+	ANIM_rotate_begin	0.98962498	-0.14025334	-0.031168487	tu154b2/custom/switchers/spu_4_source_anim
 	ANIM_rotate_key	0	0
 	ANIM_rotate_key	1	30.00007
 	ANIM_rotate_end

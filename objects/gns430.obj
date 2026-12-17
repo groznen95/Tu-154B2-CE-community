@@ -3652,7 +3652,7 @@ ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000139 -0.000990 0.000000 1.00
 TRIS 657 186
 ANIM_end
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000139 -0.000990 0.000000 1.000000 tu154b2/custom/buttons/tcas/tcas_ident_btn
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000139 -0.000990 0.000000 1.000000 tu154b2/custom/buttons/tcas/tcas_ident_btn_anim
 TRIS 843 186
 ANIM_end
 ANIM_begin
@@ -3686,7 +3686,7 @@ ANIM_end
 ANIM_begin
 ANIM_hide 0.000000 0.000000 tu154b2/custom/anim/show_taws
 ANIM_begin
-ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000139 -0.000990 0.000000 1.000000 tu154b2/custom/buttons/ovhd/egpws_control
+ANIM_trans 0.000000 0.000000 0.000000 0.000000 -0.000139 -0.000990 0.000000 1.000000 tu154b2/custom/buttons/ovhd/egpws_control_anim
 ATTR_light_level 0.000000 1.000000 sim/custom/kontur/srpbz_test_lit
 ATTR_hard 
 TRIS 4197 177
