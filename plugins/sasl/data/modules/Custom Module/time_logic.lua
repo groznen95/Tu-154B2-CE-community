@@ -25,7 +25,7 @@ function update()
 	--print(passed)
 	--if curent_m - last_m == 0 then passed = 0 end
 	if passed > 0.1 then passed = 0.1 end
-	if pse==1 then--passed+frame_time_last+frame_time_last2+frame_time_last3+frame_time_last4+frame_time_last5==0 then
+	if get(pse) == 1 then--passed+frame_time_last+frame_time_last2+frame_time_last3+frame_time_last4+frame_time_last5==0 then
 		set(frame_time, 0)
 	else
 		set(frame_time, passed)
