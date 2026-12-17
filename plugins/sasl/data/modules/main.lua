@@ -158,6 +158,9 @@ components = {
 	msrp {},
 	brake_system {},
 	sounds {},
+	efb_os { -- our own system on the EFB tablets
+		position = {0, 0, 4096, 4096},
+	},
 	panels_2d {},
 	--camera_shake {},
 

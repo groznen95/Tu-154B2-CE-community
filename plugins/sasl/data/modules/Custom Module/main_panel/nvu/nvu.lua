@@ -48,6 +48,35 @@ nvu_navplan = {
     }
 }
 
+-- The EFB OS tablet writes a SimBrief route to pa3/gen_plans/simbrief.json
+-- and fires this command; nvu_navplan lives here, so the loading does too.
+local load_simbrief_cmd = sasl.createCommand("tu154b2/custom/nvu/pa3/load_simbrief",
+    "Load the SimBrief route from the EFB into the PA-3 map")
+sasl.registerCommandHandler(load_simbrief_cmd, 0, function(phase)
+    if phase ~= SASL_COMMAND_END then return 0 end
+    local f = io.open(pa3_path .. "/gen_plans/simbrief.json", "r")
+    if not f then
+        sasl.logWarning("PA-3: no gen_plans/simbrief.json to load")
+        return 0
+    end
+    local ok, plan = pcall(require("json").decode, f:read("*all"))
+    f:close()
+    if not ok or type(plan) ~= "table" or type(plan.Legs) ~= "table" then
+        sasl.logWarning("PA-3: cannot parse gen_plans/simbrief.json")
+        return 0
+    end
+    -- keep the table itself: other components hold references to it
+    nvu_navplan.Name = plan.Name or ""
+    nvu_navplan.ShortDesc = plan.ShortDesc or ""
+    nvu_navplan.LongDesc = plan.LongDesc or ""
+    for i = #nvu_navplan.Legs, 1, -1 do nvu_navplan.Legs[i] = nil end
+    for i, leg in ipairs(plan.Legs) do nvu_navplan.Legs[i] = leg end
+    set(nvu_navplan_changed, 1)
+    local redraw = sasl.findCommand("tu154b2/custom/nvu/pa3/redraw")
+    if redraw then sasl.commandOnce(redraw) end
+    return 0
+end)
+
 addSearchPath(sasl.getXPlanePath() .. "/Resources/bitmaps/interface")
 addSearchPath(sasl.getXPlanePath() .. "/Resources/bitmaps/interface11")
 
